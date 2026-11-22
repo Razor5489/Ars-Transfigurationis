@@ -6,6 +6,7 @@ from reportlab.pdfbase.pdfmetrics import stringWidth
 
 ROOT=Path(__file__).parent
 DATA=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');let c={};vm.createContext(c);vm.runInContext(fs.readFileSync('content.js','utf8')+'\\n'+fs.readFileSync('server-lessons.js','utf8')+'\\nthis.out={years:YEARS,lessons:LESSONS}',c);process.stdout.write(JSON.stringify(c.out));"],cwd=ROOT))
+for lesson in DATA['lessons']:lesson['source']='Edmund Valemont · Appunti per il corso di Trasfigurazione'
 OUT=ROOT/'pages';OUT.mkdir(exist_ok=True)
 ROMAN=['I','II','III','IV','V','VI','VII'];PAGES=[];CHAPTERS=[];SECTIONS=[]
 NOTES=json.loads((ROOT/'spell-notes.json').read_text())
@@ -157,13 +158,13 @@ for yi,y in enumerate(DATA['years']):
         PAGES[-1]['title']=l['title']+' · Esercizio e ripasso'
 
 p=Leaf('Lexicon','Il lessico della forma','Parole da usare con precisione')
-for h,s in [('Trasfigurazione','Modifica di un bersaglio presente secondo un risultato progettato.'),('Evocazione','Apparizione di un risultato temporaneo; non equivale alla creazione illimitata di vita o risorse.'),('Animazione','Movimento imposto a un manufatto, senza attribuirgli volontà autonoma.'),('Detrasfigurazione','Ripristino o correzione di un effetto trasfigurativo.'),('Potenza, durata, efficacia','Coesione della forma, tempo dell’effetto e corrispondenza al progetto sono criteri distinti.'),('Chartanimus','Esempio complementare del riferimento: una figura animale di carta conserva l’essenza cartacea. Non sostituisce le tre formule del primo anno assegnate dalla scuola.')]:p.heading(h);p.paragraph(s,11.5,leading=17)
+for h,s in [('Trasfigurazione','Modifica di un bersaglio presente secondo un risultato progettato.'),('Evocazione','Apparizione di un risultato temporaneo; non equivale alla creazione illimitata di vita o risorse.'),('Animazione','Movimento imposto a un manufatto, senza attribuirgli volontà autonoma.'),('Detrasfigurazione','Ripristino o correzione di un effetto trasfigurativo.'),('Potenza, durata, efficacia','Coesione della forma, tempo dell’effetto e corrispondenza al progetto sono criteri distinti.'),('Chartanimus','Una figura animale di carta conserva l’essenza cartacea. L’animazione della figura non la rende un animale vivente.')]:p.heading(h);p.paragraph(s,11.5,leading=17)
 add(p,'Lessico essenziale');SECTIONS.append(['Lessico',75])
 p=Leaf('Appendice · Ordinamento','Le formule del primo anno','L’insegnamento della scuola e la struttura del volume')
 p.heading('Lezioni di Trasfigurazione');p.paragraph('Colovaria, Aguamenti e Avis risultano assegnati al primo anno nelle lezioni della scuola. La prima settimana prepara il metodo e il mutamento cromatico; la seconda affronta Aguamenti e Avis, con il ripasso dei limiti.')
-p.heading('Il ruolo del riferimento');p.paragraph('Il libro «Trasfigurazione» costituisce la base teorica. Le lezioni della scuola definiscono invece la collocazione delle formule nel programma. Avis viene anticipato al primo anno; il confronto con Avifors resta un approfondimento successivo.')
-p.heading('Edizione e attribuzione');p.paragraph('Ars Transfigurationis è un volume personale di Edmund Valemont, preparato per l’esperienza roleplay di NightFall. Le attività sono proposte didattiche originali. I riferimenti a personaggi o avvenimenti posteriori al 1890 sono esclusi.')
-p.paragraph('Creato per NightFall da Razor. Progetto amatoriale, non ufficiale.',10,MUTED)
+p.heading('Il confronto fra le formule');p.paragraph('Avis viene studiato nel primo anno. Il successivo confronto con Avifors aiuta a distinguere l’evocazione dal mutamento di un bersaglio presente: nomi e risultati simili non rendono identiche le due operazioni.')
+p.heading('Il consiglio del maestro');p.paragraph('Conservate negli appunti anche le prove non riuscite. Una descrizione sincera dell’errore permette di comprenderne la causa e di correggerlo; un risultato nascosto impedisce sia il giudizio sia l’apprendimento.')
+p.paragraph('Professor Edmund Valemont · Hogwarts · MDCCCXC',10,MUTED)
 add(p,'Lezioni della scuola');SECTIONS.append(['Appendice',76])
 supplements=[n for n in NOTES if n['lesson'] is None]
 if supplements:
@@ -215,8 +216,8 @@ if supplement_start:p.row('Repertorio delle formule · Schede distinte',str(supp
 p.row('Finis',str(chapter_pages['Finis']))
 p.paragraph('Le schede delle formule si trovano nelle rispettive lezioni. Il repertorio raccoglie le voci complementari. L’indice ricercabile permette di trovare ogni incantesimo per nome.',10,MUTED)
 replace_leaf(2,p)
-for item in PAGES:item['image']+='?v=20261118-nozioni1'
-for cover_index in (0,len(PAGES)-1):PAGES[cover_index]['image']=PAGES[cover_index]['image'].split('?')[0]+'?v=20261121-cover2'
+for item in PAGES:item['image']+='?v=20261122-inrole4'
+for cover_index in (0,len(PAGES)-1):PAGES[cover_index]['image']=PAGES[cover_index]['image'].split('?')[0]+'?v=20261122-inrole4'
 (ROOT/'book-data.json').write_text(json.dumps({'pages':PAGES,'chapters':CHAPTERS,'sections':SECTIONS},ensure_ascii=False,indent=2))
 index=ROOT/'index.html'
 if index.exists() and 'id="book-data"' in index.read_text():
