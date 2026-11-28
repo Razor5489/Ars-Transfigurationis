@@ -216,11 +216,13 @@ if supplement_start:p.row('Repertorio delle formule · Schede distinte',str(supp
 p.row('Finis',str(chapter_pages['Finis']))
 p.paragraph('Le schede delle formule si trovano nelle rispettive lezioni. Il repertorio raccoglie le voci complementari. L’indice ricercabile permette di trovare ogni incantesimo per nome.',10,MUTED)
 replace_leaf(2,p)
-for item in PAGES:item['image']+='?v=20261122-inrole4'
-for cover_index in (0,len(PAGES)-1):PAGES[cover_index]['image']=PAGES[cover_index]['image'].split('?')[0]+'?v=20261122-inrole4'
+for item in PAGES:item['image']+='?v=20261128-revisione'
+for cover_index in (0,len(PAGES)-1):PAGES[cover_index]['image']=PAGES[cover_index]['image'].split('?')[0]+'?v=20261128-revisione'
 (ROOT/'book-data.json').write_text(json.dumps({'pages':PAGES,'chapters':CHAPTERS,'sections':SECTIONS},ensure_ascii=False,indent=2))
 index=ROOT/'index.html'
 if index.exists() and 'id="book-data"' in index.read_text():
     packed=json.dumps({'pages':PAGES,'chapters':CHAPTERS,'sections':SECTIONS},ensure_ascii=False).replace('</','<\\/')
     index.write_text(re.sub(r'(<script id="book-data" type="application/json">).*?(</script>)',lambda m:m[1]+packed+m[2],index.read_text(),flags=re.S))
 print(f'{len(PAGES)} pagine A4, {len(DATA["lessons"])} lezioni. Nessun testo supera il margine inferiore.')
+
+index.write_text(re.sub(r'max="[0-9]+"',f'max="{len(PAGES)}"',index.read_text()))

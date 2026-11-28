@@ -1,265 +1,676 @@
-const YEARS = [
- {name:'Fondamenti della forma',goal:'Osservare la materia, visualizzare il risultato e riconoscere i limiti della trasformazione.'},
- {name:'La materia e le sue forme',goal:'Passare dall’oggetto alla forma desiderata e valutare la qualità del risultato.'},
- {name:'Correggere e distinguere',goal:'Ripristinare la forma, distinguere trasformazione ed evocazione e controllare l’ambiente.'},
- {name:'Pietra, moto e proporzione',goal:'Comprendere litotrasfigurazione, animazione, variazioni di dimensione e scambio.'},
- {name:'L’arte dell’evocazione',goal:'Progettare apparizioni temporanee e distinguere gli effetti di formule affini.'},
- {name:'La forma umana',goal:'Studiare le trasformazioni umane, i loro requisiti e le procedure di controllo.'},
- {name:'Identità e metamorfosi',goal:'Distinguere capacità apprese, doti innate e maledizioni, senza confonderle con semplici incantesimi.'}
+const YEARS=[
+  {
+    "name": "Fondamenti della forma",
+    "goal": "Osservare la materia, visualizzare il risultato e riconoscere i limiti della trasformazione."
+  },
+  {
+    "name": "La materia e le sue forme",
+    "goal": "Passare dall’oggetto alla forma desiderata e valutare la qualità del risultato."
+  },
+  {
+    "name": "Oggetti, correzione e colore",
+    "goal": "Correggere gli effetti, trasformare oggetti e confrontare figure, fiori e colore dei capelli."
+  },
+  {
+    "name": "Struttura, percorso e proporzioni",
+    "goal": "Studiare Duro, Glisseo, Epoximise, Engorgio e Reducio su oggetti e modelli."
+  },
+  {
+    "name": "Evocazione e responsabilità",
+    "goal": "Distinguere comparsa, contenimento e forma; approfondire Incarcerous e lo studio di Melofors."
+  },
+  {
+    "name": "Copia, modelli e limiti del corpo",
+    "goal": "Confrontare effetti corporei, modello draconico e copie di oggetti comuni, mantenendo distinti studio e pratica specialistica."
+  },
+  {
+    "name": "Animazione, identità e ripristino",
+    "goal": "Affrontare l’animazione avanzata e le trasformazioni umane, distinguendole da doti innate e maledizioni."
+  }
 ];
-// Ogni anno: settimana 1, incontri 1–2; settimana 2, incontri 3–4.
-// Testi rielaborati dal volume Trasfigurazione fornito dall’utente.
-const LESSONS = [
- ['L’arte di trasformare','Concentrazione e osservazione',
- 'La Trasfigurazione modifica la forma e le proprietà della materia. Non basta desiderare un oggetto diverso: occorre conoscere ciò che si ha davanti e immaginare con precisione il risultato. Una trasformazione ben eseguita unisce intenzione, controllo e osservazione.',
- 'La concentrazione mantiene stabile l’immagine mentale. Postura, pronuncia e movimento della bacchetta sostengono l’esecuzione; nessuno di questi elementi sostituisce la conoscenza del bersaglio. Una distrazione può produrre un risultato parziale, incoerente o instabile.',
- 'Prima di ogni tentativo, descrivere lo stato iniziale, definire una sola modifica e prevedere come riconoscerne l’esito. Il primo esercizio è interamente preparatorio: osservare bene vale più che lanciare in fretta.',
- 'Un foglio di pergamena, un oggetto semplice e un quaderno.',
- ['Osserva l’oggetto senza impugnare la bacchetta e annota tre proprietà verificabili.','Descrivi la forma finale senza usare espressioni vaghe come “più bello” o “diverso”.','Ripeti la descrizione dopo una breve pausa: controlla se i dettagli restano coerenti.'],
- 'L’allievo distingue lo stato iniziale dal risultato desiderato e sa spiegare perché una distrazione compromette la trasformazione.',
- 'Un risultato assomiglia alla tua idea, ma cambia continuamente dimensione: perché la somiglianza non basta?',
- 'La stabilità e il controllo contano quanto l’aspetto; una visualizzazione incostante rende incostante il risultato.','2, cap. 1'],
- ['I cinque parametri','Spazio, struttura, colore, tonalità, essenza',
- 'Lo spazio descrive altezza, larghezza e profondità. La struttura riguarda forma, materiale e organizzazione delle parti. Prima di trasformare un oggetto, occorre distinguere la sua estensione dalla sua composizione: rimpicciolire non equivale a cambiare materiale.',
- 'Il colore identifica la tinta generale; la tonalità ne descrive sfumature, luminosità e dettagli. Un piumaggio può avere un colore corretto e apparire comunque piatto se non sono state visualizzate le differenze tra le singole penne.',
- 'Nel modello didattico di questo volume l’essenza è l’identità originaria del soggetto e rimane invariata. Una figura animale ricavata dalla carta non acquista per questo una vita naturale. I parametri trattati sono cinque: l’essenza non va confusa con la concentrazione, che serve a governarli.',
- 'Un oggetto di legno e una descrizione del risultato atteso.',
- ['Compila cinque righe, una per ciascun parametro dell’oggetto iniziale.','Progetta una modifica del solo colore e indica ciò che deve rimanere invariato.','Progetta una seconda modifica della struttura e confronta le due difficoltà.'],
- 'La scheda distingue tutti i parametri e non attribuisce una nuova essenza al risultato.',
- 'Una scatola diventa blu, conservando forma e dimensioni: quali parametri descrivi per dimostrare che il progetto è stato rispettato?',
- 'Il colore cambia; spazio, struttura ed essenza rimangono quelli previsti. La tonalità va controllata rispetto alla finitura richiesta.','2–3, cap. 2'],
- ['Chartanimus','La prima forma cartacea',
- 'Chartanimus trasforma un foglio in una figura animale di carta animata. È un esercizio introduttivo perché il materiale rimane riconoscibile e permette di seguire il passaggio da una superficie distesa a una costruzione tridimensionale.',
- 'La struttura richiede la maggiore attenzione: pieghe, appoggi e proporzioni devono rendere leggibile l’animale scelto. Lo spazio cambia nella disposizione, senza richiedere un aumento arbitrario del foglio. Colore e tonalità restano quelli della carta di partenza.',
- 'L’essenza rimane cartacea. Il movimento non dimostra la nascita di un animale: indica soltanto un effetto magico. Il docente stabilisce pronuncia e gesto della formula durante la dimostrazione, poiché il testo di riferimento non ne fornisce una sequenza completa.',
- 'Un foglio per allievo; modello cartaceo semplice predisposto dal docente.',
- ['Scegli una figura semplice e descrivine due appoggi e una caratteristica distintiva.','Visualizza il foglio ripiegato, conservando il suo colore e il suo materiale.','Esegui un tentativo guidato di Chartanimus e osserva forma e stabilità senza inseguire il movimento.'],
- 'La figura è riconoscibile, mantiene le proprietà della carta e non presenta parti indefinite.',
- 'La figura si muove ma non somiglia all’animale progettato: quale parametro richiede una nuova preparazione?',
- 'La struttura: il movimento non corregge una forma incoerente.','4, Chartanimus'],
- ['I limiti della trasformazione','Gamp e il bilancio del primo anno',
- 'Il volume di riferimento presenta cinque limiti: denaro, cibo, vita, informazioni e amore. Questa classificazione appartiene al quadro didattico adottato dal manuale e serve a separare una somiglianza esteriore dall’acquisizione delle proprietà autentiche.',
- 'Una copia di una moneta non diventa valuta autentica; una forma simile a un alimento non costituisce nutrimento. Animare la carta non genera vita naturale. Modificare le parole di un libro non rende vera l’informazione inventata, né un effetto magico equivale a un sentimento autentico.',
- 'Il traguardo del primo anno è saper progettare una trasformazione semplice, descriverla attraverso i cinque parametri e riconoscere ciò che il suo aspetto non dimostra. Il ripasso conclude il ciclo delle due settimane e prepara alla materia inanimata.',
- 'Cinque casi scritti e la scheda di Chartanimus.',
- ['Classifica una moneta copiata, un frutto apparente e un animale di carta.','Per ciascun caso separa ciò che si vede da ciò che si può realmente affermare.','Rivedi la tua scheda di Chartanimus e aggiungi un limite esplicito al risultato.'],
- 'L’allievo motiva i limiti senza confondere imitazione, autenticità e creazione.',
- 'Un oggetto ha l’aspetto e il profumo di una mela: è sufficiente per considerarlo cibo?',
- 'No. La somiglianza sensoriale non dimostra che sia un alimento commestibile.','4–5, cap. 3'],
- ['Dall’oggetto all’ago','Trasfigurazione inanimata · Acutus',
- 'La Trasfigurazione inanimata parte da un soggetto privo di vita naturale. Può condurre a un altro oggetto oppure a una forma animata apparente. In entrambi i casi, secondo il modello del volume, l’essenza resta quella di partenza.',
- 'Acutus produce un piccolo ago. Occorre visualizzare un corpo sottile, un’estremità appuntita e una cruna riconoscibile: il colore metallico da solo non basta. La riduzione dello spazio e la precisione della struttura devono essere progettate insieme.',
- 'Una punta non rende automaticamente riuscita la trasfigurazione: l’ago deve avere proporzioni coerenti e una superficie uniforme. Si lavora su un vassoio e si osserva il risultato senza portarlo vicino al viso.',
- 'Piccolo oggetto predisposto dal docente, vassoio e scheda dei parametri.',
- ['Descrivi il bersaglio iniziale e disegna l’ago con punta e cruna.','Indica quali parametri cambieranno e quali rimarranno invariati.','Esegui Acutus sotto guida; confronta il risultato con il disegno senza maneggiarne la punta.'],
- 'Punta, corpo e cruna sono distinguibili; dimensioni e materiale corrispondono al progetto.',
- 'Ottieni una sottile barretta d’argento priva di cruna: che cosa manca?',
- 'La struttura funzionale dell’ago; il colore e la sottigliezza non sono sufficienti.','5, Acutus'],
- ['Apparenza e consistenza','Malum e Gommosus',
- 'Malum trasforma un oggetto in una mela apparente, non commestibile. Buccia, profilo e sfumature danno verosimiglianza, ma l’essenza iniziale non diventa quella di un alimento. Questo esempio applica il limite già studiato nel primo anno.',
- 'Gommosus rende morbida ed elastica una superficie o un oggetto. Qui la modifica centrale riguarda la consistenza della struttura, mentre il profilo e la colorazione possono restare riconoscibili. Le due formule mostrano che una trasformazione può essere evidente alla vista oppure rilevante soprattutto per le proprietà del materiale.',
- 'Il confronto va eseguito su bersagli distinti, evitando di sovrapporre effetti senza averli prima compresi. Nel laboratorio si privilegia Gommosus; Malum viene osservato in dimostrazione e descritto nella scheda.',
- 'Due campioni separati e identificati; uno riservato alla dimostrazione di Malum.',
- ['Annota quali proprietà rendono credibile una mela e perché non ne provano la commestibilità.','Su un campione predisposto, progetta una sola modifica della consistenza.','Applica Gommosus sotto guida e confronta la risposta del materiale con quella iniziale.'],
- 'L’allievo distingue forma, consistenza e proprietà autentiche senza considerare commestibile il risultato di Malum.',
- 'Un campione mantiene colore e sagoma ma diventa elastico: la trasformazione è fallita?',
- 'Non necessariamente: se questo era il progetto di Gommosus, il parametro modificato è la struttura.','5–6, Malum e Gommosus'],
- ['La figura animata','Vermiculus, Snufflifors e Incarcifors',
- 'Vermiculus e Snufflifors conducono da un piccolo oggetto a una forma animale apparente. La differenza rispetto all’oggetto trasformato in un altro oggetto sta soprattutto nella complessità della struttura: segmenti, zampe, coda e rivestimento richiedono una visualizzazione distinta.',
- 'Snufflifors produce una figura di topo e chiede maggiore cura nei dettagli rispetto a una forma vermiforme. Nessuno dei due casi dimostra la creazione di vita naturale. La durata e la stabilità vanno osservate, senza attribuire al risultato emozioni o autonomia non accertate.',
- 'Incarcifors trasforma un oggetto in una gabbia: non la evoca dal nulla. Sbarre, base e chiusura devono adattarsi al progetto. È la formula principale dell’incontro, perché permette di verificare direttamente spazio e struttura senza ricorrere a un bersaglio vivente.',
- 'Oggetto semplice, disegno di una piccola gabbia; figure animali in dimostrazione.',
- ['Confronta le difficoltà di una forma vermiforme e di un topo sulla scheda dei parametri.','Disegna una gabbia con base, sbarre e chiusura; individua l’oggetto da trasformare.','Esegui Incarcifors sul bersaglio predisposto e verifica la completezza della struttura.'],
- 'La gabbia deriva da un bersaglio preciso e conserva proporzioni e chiusura coerenti.',
- 'Quale differenza separa Incarcifors da una formula che fa apparire corde dalla bacchetta?',
- 'Incarcifors trasforma materia già presente; l’apparizione di corde appartiene all’evocazione.','6–7'],
- ['Valutare una trasformazione','Feraverto, Inferacus e le tre caratteristiche',
- 'Potenza, durata ed efficacia descrivono aspetti diversi del risultato. La potenza sostiene la coesione della forma; la durata indica per quanto tempo l’effetto rimane attivo; l’efficacia esprime quanto il risultato corrisponde al progetto.',
- 'Feraverto trasforma un piccolo animale in un calice. Nel quadro del manuale, il liquido apparente non va bevuto. Un calice che conserva piume è un esempio di efficacia incompleta, anche se rimane stabile per un certo tempo.',
- 'Inferacus trasforma un riccio o un porcospino in un portaspilli: corpo e aculei devono essere ripensati insieme. Gli esempi su animali vengono affidati al docente; l’allievo conclude l’anno con un’analisi diagnostica e con il confronto fra i parametri iniziali e finali.',
- 'Schede illustrate di risultati completi e incompleti; dimostrazione del docente.',
- ['Osserva un calice con residui della forma iniziale e descrivi il difetto.','Separa il giudizio sull’efficacia da quello sulla durata.','Confronta Feraverto e Inferacus e indica che cosa resta invariato nell’essenza.'],
- 'Il giudizio finale distingue le tre caratteristiche e motiva almeno un difetto osservabile.',
- 'Una trasformazione dura a lungo, ma non corrisponde alla forma richiesta: quale caratteristica è insufficiente?',
- 'L’efficacia. Una lunga durata non rende corretto un risultato difettoso.','7–8'],
- ['Ritrovare la forma iniziale','Detrasfigurazione · Reparifarge',
- 'La Detrasfigurazione riguarda il ripristino o la correzione degli effetti trasfigurativi. Il riferimento essenziale resta la forma di partenza: senza conoscerla è difficile distinguere un recupero corretto da un’ulteriore modifica.',
- 'Reparifarge è presentato dal volume come la formula che restituisce la forma iniziale a una trasfigurazione mal riuscita. Chi ha eseguito il primo tentativo possiede spesso un vantaggio: conosce il bersaglio e il progetto che non è stato realizzato.',
- 'Non si devono considerare tutte le formule di cessazione intercambiabili. Prima di intervenire occorre riconoscere la natura dell’effetto e affidare al docente i casi complessi. L’esercizio di oggi usa solo un oggetto trasformato in modo incompleto e predisposto per il ripristino.',
- 'Oggetto di prova, descrizione o disegno del suo stato originario.',
- ['Ricostruisci i cinque parametri iniziali prima di toccare il risultato incompleto.','Individua e descrivi le parti che non corrispondono alla forma originaria.','Esegui Reparifarge sotto guida e confronta nuovamente il bersaglio con la scheda.'],
- 'Il ripristino corrisponde allo stato documentato e non lascia modifiche evidenti.',
- 'Perché il disegno iniziale è utile anche a chi non ha lanciato la prima formula?',
- 'Fornisce un riferimento verificabile per ricostruire i parametri della forma da recuperare.','8, cap. 1'],
- ['Un bersaglio, due origini','Lapifors e gli incantesimi bivalenti',
- 'Un incantesimo bivalente agisce su due categorie di soggetti. Lapifors può trasformare un oggetto o un animale in un coniglio: il risultato esteriore può essere simile, ma il punto di partenza cambia la difficoltà del progetto.',
- 'Partire da un animale offre una struttura già organizzata in parti corporee. Partire da un oggetto richiede di immaginare una disposizione molto diversa: orecchie, zampe, manto e proporzioni non possono essere lasciati indefiniti.',
- 'L’essenza rimane quella iniziale in entrambi i casi. Per questo osservare solo il risultato non basta a ricostruire ciò che è accaduto. Il lavoro della classe riguarda un oggetto predisposto; il confronto con un animale resta una dimostrazione guidata.',
- 'Oggetto semplice e due schede che descrivono origini differenti.',
- ['Disegna una figura di coniglio con proporzioni esplicite.','Compila due progetti: uno da oggetto, uno da animale, senza eseguire il secondo.','Analizza una dimostrazione di Lapifors e indica il passaggio strutturale più complesso.'],
- 'L’allievo riconosce la bivalenza e collega la difficoltà al bersaglio iniziale.',
- 'Due risultati identici hanno necessariamente la stessa essenza?',
- 'No. Nel modello del manuale l’essenza dipende dal soggetto originario e rimane invariata.','8–9, Lapifors'],
- ['Trasformare o evocare','Avifors, Avis e Farfallus Explodit',
- 'Avifors trasforma un bersaglio in una forma di volatile. Avis fa apparire uccelli dalla bacchetta. La differenza non sta soltanto nell’aspetto finale: nel primo caso si segue la trasformazione di materia presente, nel secondo si osserva un’apparizione temporanea.',
- 'Becco, ali e piumaggio esigono un progetto accurato. Tonalità e dettagli distinguono un rivestimento credibile da una superficie uniforme. Il volume descrive anche Farfallus Explodit, che produce farfalle luminose capaci di distrarre e di rivelare la posizione di chi le evoca.',
- 'Si studia la distinzione fra gli effetti senza impiegarli contro compagni. La dimostrazione principale riguarda Avifors su un oggetto noto; gli altri due effetti vengono confrontati attraverso descrizioni guidate.',
- 'Oggetto identificato; schede di confronto delle tre formule.',
- ['Segui visivamente il bersaglio iniziale durante la dimostrazione di Avifors.','Segna se il risultato deriva da una trasformazione o da un’apparizione.','Confronta Avis e Farfallus Explodit indicando quale effetto renderebbe visibile una posizione nascosta.'],
- 'La classificazione dipende dall’origine dell’effetto, non dal solo animale osservato.',
- 'Vedi uno stormo: che cosa devi sapere per distinguere Avis da Avifors?',
- 'Devi sapere se era presente un bersaglio trasformato oppure se lo stormo è apparso dalla bacchetta.','9–10'],
- ['Controllo e difesa','Glisseo, Furunculus e recupero della lucidità',
- 'Glisseo converte una scala in uno scivolo: l’effetto riguarda soprattutto la struttura della superficie. L’area occupata può restare simile, ma la funzione cambia completamente. È un esempio di trasformazione dell’ambiente che richiede di prevedere le conseguenze del movimento.',
- 'Furunculus è descritto come una fattura che provoca eruzioni sulla pelle. Si riconosce teoricamente e non si sperimenta sui compagni. Il confronto ricorda che un piccolo cambiamento visibile può avere effetti rilevanti sul bersaglio.',
- 'Il volume tratta anche la difesa quando una trasformazione impedisce la parola. La concentrazione e la magia non verbale richiedono preparazione avanzata: il terzo anno non ne garantisce la padronanza. Fermarsi, conservare lucidità e richiedere l’intervento del docente resta la procedura dell’esercizio.',
- 'Modello da tavolo di una scala e casi scritti; nessun passaggio praticato da persone.',
- ['Descrivi come cambia la funzione di una scala sotto Glisseo.','Individua il rischio per chi si trova sulla superficie durante il cambiamento.','Risolvi un caso scritto spiegando perché un allievo non deve presumere di saper detrasfigurare senza parola.'],
- 'L’allievo collega forma, funzione e controllo dell’ambiente e riconosce i propri limiti di preparazione.',
- 'Un effetto modifica poco lo spazio: significa che le conseguenze sono trascurabili?',
- 'No. La trasformazione della struttura o della funzione può avere conseguenze rilevanti anche senza aumento di dimensioni.','8, difesa; 10, Glisseo e Furunculus'],
- ['La materia di pietra','Litotrasfigurazione · Duro',
- 'La litotrasfigurazione comprende trasformazioni nelle quali la pietra compare come materiale iniziale o finale. Il termine identifica una relazione con la materia, non un’autorizzazione a modificare indiscriminatamente qualsiasi bersaglio.',
- 'Duro indurisce o rende pietroso l’oggetto colpito. Nel modello del riferimento, lo spazio resta invariato e l’attenzione si concentra sulla consistenza. La somiglianza cromatica con la pietra non dimostra da sola che il materiale sia stato trasformato correttamente.',
- 'La complessità aumenta con le dimensioni del bersaglio. Il laboratorio usa un campione piccolo e separato dagli arredi: occorre distinguere il progetto intenzionale dagli effetti che una modifica della consistenza avrebbe sull’uso quotidiano dell’oggetto.',
- 'Campione piccolo predisposto dal docente e supporto di osservazione.',
- ['Annota forma, colore e consistenza iniziali.','Progetta l’indurimento senza modificare le dimensioni del campione.','Osserva Duro in esecuzione guidata e verifica quali proprietà sono cambiate.'],
- 'La descrizione distingue consistenza e apparenza e non attribuisce cambiamenti a parametri rimasti invariati.',
- 'Un campione è grigio come una pietra ma ancora flessibile: quale verifica manca?',
- 'La verifica della consistenza, cioè della modifica strutturale richiesta.','10–11, litotrasfigurazione e Duro'],
- ['Dare moto ai manufatti','Trasfigurazione d’animazione',
- 'Animare un manufatto significa conferirgli movimento governato dalla magia. Non significa attribuirgli vita, coscienza o volontà autonoma. Il progetto deve includere non soltanto la forma ferma, ma anche il modo in cui le sue parti possono muoversi.',
- 'Un’armatura è composta da parti articolabili e presenta cavità interne. Una statua ricavata da un blocco pieno oppone una struttura differente alla visualizzazione del movimento. Il confronto aiuta a capire perché la forma iniziale determina il carico di concentrazione.',
- 'Il riferimento presenta Piertotum Locomotor come formula d’animazione. Per l’allievo il principio guida è un bersaglio, un comando semplice e un percorso previsto. La lezione si svolge come dimostrazione del docente, senza animare arredi occupati o strutture della scuola.',
- 'Piccolo manufatto da dimostrazione e disegno del percorso.',
- ['Individua le parti che dovrebbero articolarsi prima del movimento.','Scrivi un comando unico, breve e verificabile.','Osserva la dimostrazione e controlla se il manufatto esegue soltanto il compito previsto.'],
- 'Il comando è univoco e la descrizione non attribuisce intenzioni proprie al manufatto.',
- 'Una statua esegue un ordine: quale prova manca per considerarla viva?',
- 'Il movimento imposto non dimostra vita o coscienza; l’animazione è un effetto governato dal mago.','11–12, animazione'],
- ['La forma draconica','Draconifors e il controllo di una figura complessa',
- 'Draconifors viene presentato nel riferimento come animazione di una figura di drago. Il suo studio riunisce litotrasfigurazione e movimento: ali, coda, arti e proporzioni devono essere pensati come un insieme.',
- 'Una forma complessa non diventa gestibile soltanto perché è piccola. Ogni parte in movimento richiede un progetto coerente e una concentrazione continua; ingrandire il bersaglio prima della trasformazione rende ancora più impegnativo il controllo.',
- 'In questa edizione l’argomento rimane teorico, con analisi di un modello statico. Non si riprendono le attribuzioni storiche novecentesche presenti nel libro di partenza, incompatibili con la datazione del corso. L’obiettivo è riconoscere difficoltà e limiti, senza promettere abilità avanzate agli allievi.',
- 'Figura draconica statica e disegno dei suoi possibili movimenti.',
- ['Segna sul disegno le parti che richiederebbero articolazione.','Confronta un semplice passo con il volo e spiega quale progetto richieda più controllo.','Indica come un aumento di dimensioni inciderebbe sul compito del trasfiguratore.'],
- 'L’allievo motiva la complessità senza confondere l’animazione di una figura con la creazione di un drago naturale.',
- 'Perché ingrandire prima il modello non rende automaticamente migliore la trasformazione?',
- 'Aumenta l’estensione del bersaglio e il controllo necessario; la grandezza non corregge un progetto incompleto.','10–11, Draconifors'],
- ['Dimensione e scambio','Engorgio, Reducio e Diminuendo',
- 'Il volume raccoglie tra gli effetti trasfigurativi impercettibili alcune modifiche nelle quali un parametro è visualizzato quasi automaticamente. Engorgio amplia le dimensioni; Reducio è studiato qui come formula di riduzione degli oggetti, mentre Diminuendo compare nel confronto con i bersagli animati.',
- 'La semplicità apparente non elimina la necessità di definire un limite. Un oggetto ingrandito deve restare compatibile con il suo supporto e con l’ambiente. Il progetto deve dire quanto spazio occuperà e come si verificherà il ritorno alle proporzioni iniziali.',
- 'Gli incantesimi di scambio trasferiscono contemporaneamente uno o più parametri fra due soggetti. Si distinguono da due trasformazioni indipendenti perché i risultati dipendono l’uno dall’altro. Lo scambio viene affrontato su scheda; il laboratorio riguarda soltanto le proporzioni di un oggetto.',
- 'Piccolo oggetto, riferimento dimensionale e due schede per lo scambio.',
- ['Fissa una dimensione finale prima della dimostrazione di Engorgio.','Confronta l’oggetto con il riferimento e descrivi il ripristino guidato con Reducio.','Progetta su carta uno scambio di colore tra due oggetti e indica perché deve essere simultaneo.'],
- 'Le dimensioni sono definite e il confronto distingue scambio simultaneo e modifiche separate.',
- 'Colorare due oggetti in momenti diversi dimostra uno scambio?',
- 'No. Lo scambio richiede la relazione simultanea tra i parametri dei due soggetti.','12, impercettibili e scambio'],
- ['Portare all’esistenza','Evocazione ed evanescenza',
- 'L’evocazione fa apparire un oggetto senza trasformare davanti all’osservatore un bersaglio già individuato. Il riferimento la pone in relazione opposta all’evanescenza. Per progettare un’apparizione occorre conoscere in anticipo struttura, spazio e dettagli di ciò che si desidera ottenere.',
- 'Gli oggetti evocati non sono considerati permanenti. La loro presenza temporanea va distinta dalla creazione di vita o dalla produzione di risorse autentiche senza limiti. Restano validi i confini discussi nei fondamenti.',
- 'Un allievo deve saper ricostruire la sequenza dell’effetto: c’era un bersaglio che è cambiato, oppure è apparso un nuovo oggetto? La lezione apre il quinto anno con progetti e classificazioni, senza aggiungere formule di evanescenza non fornite dal libro.',
- 'Casi scritti di trasformazione, evocazione e scomparsa.',
- ['Classifica tre scene indicando il punto di partenza di ciascun effetto.','Progetta un piccolo oggetto evocato descrivendone tutti i parametri osservabili.','Spiega quali prove useresti per seguirne presenza e durata.'],
- 'L’allievo distingue apparizione, trasformazione e scomparsa senza attribuire permanenza automatica all’effetto.',
- 'Un oggetto compare sul tavolo: la sua comparsa dimostra che durerà per sempre?',
- 'No. Nel riferimento l’evocazione produce effetti temporanei da osservare e controllare.','12–13, evocazione'],
- ['Un bouquet temporaneo','Orchideus',
- 'Orchideus fa apparire un piccolo mazzo di fiori dalla punta della bacchetta. È un esempio adatto a studiare come una forma apparentemente delicata richieda comunque un progetto ordinato: gambi, foglie, petali e proporzioni devono essere coerenti.',
- 'Il colore generale non esaurisce il lavoro. Ogni petalo presenta sfumature e luminosità; se la tonalità è trascurata, il bouquet può risultare uniforme e poco definito. Scegliere pochi dettagli ben conosciuti permette di controllare meglio la visualizzazione.',
- 'La durata limitata distingue questi fiori da una pianta coltivata. La loro comparsa non dimostra la creazione di vita naturale. La lezione lavora sulla formula principale, osservando prima una dimostrazione e passando a un tentativo guidato solo quando il progetto è chiaro.',
- 'Disegno di un bouquet semplice e spazio libero davanti al banco.',
- ['Scegli un fiore semplice e descrivi gambo, foglia e petalo.','Definisci due colori e le sfumature che rendono riconoscibile il risultato.','Esegui Orchideus sotto guida o analizzane la dimostrazione, registrando completezza e durata.'],
- 'Il bouquet è coerente nel disegno delle parti e l’allievo ne riconosce il carattere temporaneo.',
- 'Petali di colore corretto ma privi di dettagli indicano un problema di quale parametro?',
- 'Della tonalità, quando mancano sfumature, luminosità e particolari della superficie.','13, Orchideus'],
- ['Congiunzione e contenimento','Epoximise e Incarcerous',
- 'Epoximise unisce due oggetti mediante una superficie adesiva. L’effetto centrale riguarda la proprietà della zona di contatto: la semplice vicinanza degli oggetti non equivale a una congiunzione riuscita.',
- 'Incarcerous genera funi destinate a contenere un bersaglio. Si distingue da Incarcifors, che modifica un oggetto già presente in una gabbia. La somiglianza del fine non deve far confondere origine, struttura e formula.',
- 'Il laboratorio principale usa Epoximise su due campioni sacrificabili predisposti dal docente. Le funi si studiano mediante un bersaglio inanimato di dimostrazione, senza pratiche sui compagni. La riuscita si giudica dalla corrispondenza con l’area di unione prevista.',
- 'Due campioni da unire e disegno dell’area di contatto.',
- ['Segna la superficie che deve aderire e descrivi ciò che deve rimanere libero.','Osserva o esegui Epoximise sotto guida, verificando l’unione prevista.','Confronta Incarcerous e Incarcifors in una tabella origine–risultato.'],
- 'La congiunzione è localizzata e le formule di contenimento vengono distinte correttamente.',
- 'Una gabbia e una fune possono avere lo stesso scopo: perché non sono lo stesso procedimento?',
- 'Incarcifors trasforma un oggetto in gabbia; Incarcerous evoca funi. Cambiano origine ed effetto.','13, Epoximise e Incarcerous'],
- ['Leggere un effetto ambiguo','Melofors e sintesi dell’evocazione',
- 'Il libro riporta due interpretazioni di Melofors: comparsa di una zucca attorno alla testa oppure trasformazione della testa stessa. Questa divergenza non va nascosta: insegna a distinguere un’osservazione da una spiegazione non ancora accertata.',
- 'Nel primo caso si descrive un’apparizione che ricopre il bersaglio; nel secondo una trasformazione umana, con requisiti ben diversi. Un unico risultato visivo può quindi suggerire meccanismi distinti. Non è corretto scegliere la spiegazione solo perché sembra più comoda.',
- 'La lezione rimane teorica e conclude l’anno confrontando Orchideus, Epoximise, Incarcerous e Melofors. Il criterio comune è descrivere origine, risultato, parametri e limiti prima di formulare il giudizio.',
- 'Due descrizioni alternative dello stesso effetto e schede delle formule del quinto anno.',
- ['Scrivi separatamente ciò che è osservato e ciò che è ipotizzato nel caso Melofors.','Indica quali informazioni servirebbero per distinguere le due interpretazioni.','Riclassifica le formule dell’anno motivando ogni scelta.'],
- 'L’allievo segnala l’incertezza invece di trasformarla in una regola arbitraria.',
- 'Due spiegazioni danno lo stesso aspetto esteriore: quale va accettata senza altre prove?',
- 'Nessuna delle due automaticamente. Servono informazioni sull’origine e sulla natura dell’effetto.','13, Melofors'],
- ['Studiare il corpo','Requisiti della Trasfigurazione umana · Crinus Muto',
- 'La Trasfigurazione umana richiede concentrazione elevata, dimestichezza e conoscenza anatomica. Il bersaglio non è un materiale intercambiabile: il progetto deve rispettare struttura, funzione e possibilità di ripristino.',
- 'Crinus Muto cambia il colore dei capelli. Anche una modifica circoscritta richiede di distinguere tinta generale, radici, punte e sfumature. Una visualizzazione disordinata può produrre un effetto differente da quello previsto.',
- 'Lo studio del sesto anno non autorizza esperimenti spontanei sulle persone. L’attività comincia con un progetto su disegno; un’eventuale dimostrazione su un volontario appartiene al docente e richiede preparazione e controllo. Non si scambia una modifica cosmetica per una padronanza dell’intero corpo.',
- 'Schema della capigliatura e campioni cromatici; attività progettuale.',
- ['Definisci il colore iniziale e quello finale senza cambiare il volume dei capelli.','Indica le differenze di tonalità tra radici e punte.','Presenta al docente il progetto e spiega come riconosceresti un effetto parziale.'],
- 'Il progetto separa colore e tonalità e riconosce i requisiti della pratica su persone.',
- 'Saper descrivere un nuovo colore basta a padroneggiare la Trasfigurazione umana?',
- 'No. Restano necessari conoscenza anatomica, controllo, esperienza e preparazione del ripristino.','14, cap. 1 e Crinus Muto'],
- ['Mutazioni circoscritte e complete','Densaugeo, Pullus e Paperante',
- 'Densaugeo modifica i denti del bersaglio, mostrando come un cambiamento localizzato possa incidere sulla funzione del corpo. Non è una formula da sperimentare tra compagni e viene studiata attraverso una descrizione diagnostica.',
- 'Pullus e Paperante sono presentati come trasformazioni in forme aviarie. Paperante conduce alla forma di un’anatra e richiede attenzione a proporzioni, becco, ali, zampe e piumaggio. La struttura umana iniziale è molto diversa dal risultato animale.',
- 'L’essenza originaria resta il riferimento del manuale. La perdita temporanea della parola rende necessario un controllo esterno affidabile: il progetto deve includere chi supervisiona e come viene gestito il ripristino. La lezione è un confronto teorico, senza trasformazioni umane eseguite dagli allievi.',
- 'Schemi di forme umane e aviarie; tre casi diagnostici.',
- ['Distingui una mutazione localizzata da una trasformazione dell’intero corpo.','Indica le parti che cambiano maggiormente nel passaggio alla forma d’anatra.','Ricostruisci un caso di effetto incompleto e proponi l’intervento del docente.'],
- 'L’analisi distingue estensione, funzione e controllo senza ridurre la difficoltà alla sola dimensione.',
- 'Una modifica riguarda soltanto i denti: perché non è automaticamente trascurabile?',
- 'Perché anche una modifica localizzata può alterare funzioni corporee e richiedere un ripristino competente.','14–16'],
- ['Anatomie lontane','Piscofors, Entomorphis e Furitum',
- 'Piscofors conduce alla forma di un pesce: squame, proporzioni e struttura differiscono profondamente dalla forma umana. Il progetto deve essere pensato come trasformazione complessiva, non come semplice sostituzione della pelle.',
- 'Entomorphis induce caratteristiche e comportamento da insetto secondo la descrizione del riferimento. Furitum conduce alla forma di un furetto. In entrambi i casi il limite alla comunicazione rende il controllo della situazione parte integrante dello studio.',
- 'Si confrontano tre anatomie per capire perché la piccola taglia del risultato non coincida con una bassa difficoltà. Gli allievi lavorano su schemi e non tentano le formule su persone o animali. La capacità di riconoscere un problema viene prima della pretesa di produrlo.',
- 'Tre schemi anatomici semplificati e una scheda dei cinque parametri.',
- ['Scegli una delle tre forme e individua i maggiori cambiamenti strutturali.','Distingui tinta generale e dettaglio del rivestimento esterno.','Spiega come l’impossibilità di parlare cambi l’organizzazione della supervisione.'],
- 'L’allievo collega complessità anatomica e controllo senza equiparare piccolezza e facilità.',
- 'Un furetto è più piccolo di un essere umano: la trasformazione richiede per questo poca concentrazione?',
- 'No. La distanza tra le strutture e la precisione richiesta restano elevate.','16, Piscofors, Entomorphis e Furitum'],
- ['Copia e alterazione del volume','Geminio e Inflatus',
- 'Geminio produce un duplicato che riprende l’aspetto dell’originale. Nel riferimento la copia non acquisisce automaticamente i poteri o il valore autentico dell’oggetto. La duplicazione non aggira i limiti già studiati su denaro e proprietà magiche.',
- 'Inflatus aumenta il volume del bersaglio ed è descritto come effetto offensivo. Viene analizzato soltanto in teoria. Una modifica dello spazio può influire sull’equilibrio e sulla funzione: conservare il colore non significa conservare tutte le condizioni iniziali.',
- 'Il bilancio del sesto anno collega capacità e responsabilità. L’allievo deve saper distinguere somiglianza da equivalenza e conoscere i requisiti prima di lavorare su un corpo. Il laboratorio principale è una comparazione guidata di copia e originale su un oggetto ordinario.',
- 'Oggetto semplice non prezioso; copia dimostrativa e scheda comparativa.',
- ['Descrivi quali proprietà puoi osservare senza attribuire poteri alla copia.','Confronta copia e originale senza usare denaro o manufatti incantati.','Risolvi un caso scritto di aumento di volume e individua i parametri coinvolti.'],
- 'Il giudizio non confonde copia visiva, autenticità e proprietà magiche.',
- 'Una copia di un oggetto incantato gli somiglia perfettamente: ne possiede necessariamente i poteri?',
- 'No. Il riferimento distingue la duplicazione dell’aspetto dall’acquisizione delle proprietà magiche.','16–17, Geminio e Inflatus'],
- ['L’animale e l’identità','Animagus',
- 'Un Animagus ha appreso a trasformarsi in un animale attraverso studio e pratica avanzati. Non si tratta di una dote acquisita leggendo una formula, né di un risultato garantito dal completamento delle lezioni scolastiche.',
- 'La forma animale è una sola e non viene scelta a piacimento. Nella trasformazione l’Animagus conserva la propria mente, ma non la normale parola umana. Il riferimento richiama inoltre l’obbligo di registrazione presso il Ministero.',
- 'Tra i precedenti storici compatibili con il corso figurano Falco Aesalon e i racconti legati a Lisette de Lapin. I casi di maghi vissuti dopo il 1890 non fanno parte di questa edizione. L’incontro è teorico: descrive un’abilità avanzata senza proporre un rituale per acquisirla.',
- 'Scheda comparativa tra trasformazione tramite incantesimo e abilità Animagus.',
- ['Elenca i tratti distintivi dell’Animagus senza confonderli con una formula temporanea.','Spiega che cosa rimane della mente e che cosa cambia nella comunicazione.','Distingui un precedente storico da una leggenda non verificata.'],
- 'L’allievo riconosce studio, forma unica e registrazione senza rivendicare l’abilità.',
- 'Studiare il capitolo rende automaticamente Animagus?',
- 'No. È un’abilità avanzata che richiede un percorso specifico, non il solo apprendimento teorico.','17–18, Animagus'],
- ['Trasformazioni e maledizioni','Animagus, licantropo e Maledictus',
- 'Il confronto tra Animagus e licantropo riguarda soprattutto volontarietà e lucidità. L’Animagus controlla una trasformazione appresa; la licantropia è una condizione diversa, legata a trasformazioni non governate nello stesso modo.',
- 'Il Maledictus è descritto nel riferimento come una strega portatrice di una maledizione del sangue trasmessa lungo la linea materna. La possibilità iniziale di alternare le forme si perde progressivamente, fino alla trasformazione definitiva.',
- 'Somiglianze esteriori non dimostrano una causa comune. Una forma animale può derivare da un’abilità, da una maledizione o da un incantesimo: prima di classificare servono informazioni su origine, controllo e reversibilità. Non si deducono diagnosi dall’aspetto di una persona.',
- 'Tre casi anonimi scritti con informazioni su origine e controllo.',
- ['Per ciascun caso indica se la trasformazione è appresa o legata a una condizione.','Confronta volontarietà, lucidità e possibilità di ritorno.','Segnala quali dati mancano prima di assegnare una categoria.'],
- 'L’allievo distingue le tre condizioni e riconosce i casi insufficientemente descritti.',
- 'Una persona assume una forma animale: puoi concludere subito che sia un Animagus?',
- 'No. Occorre conoscere causa, controllo e reversibilità della trasformazione.','18–19'],
- ['Ripristinare la forma umana','L’incantesimo Homosembiante',
- 'Il riferimento presenta l’incantesimo Homosembiante come mezzo per restituire la forma originaria a un essere umano trasfigurato. Non viene descritto come formula universale per ogni creatura o per ogni condizione di metamorfosi.',
- 'La formula riportata è “Animaleus Nobodyx”, con scansione “A-ni-mà-le-us Nò-bo-dyx”. Richiede una conoscenza accurata del soggetto e un’altissima concentrazione. La capacità di pronunciarla non equivale alla capacità di eseguirla correttamente.',
- 'L’incontro è dedicato a diagnosi e supervisione: identificare un umano trasfigurato, ricostruire la forma iniziale e affidare il ripristino al docente competente. Non si estende arbitrariamente la formula alle maledizioni ereditarie o all’acquisizione di abilità.',
- 'Scheda dello stato originario e caso scritto di trasfigurazione umana.',
- ['Individua il soggetto originario e le modifiche subite.','Ricostruisci i parametri che il ripristino dovrebbe recuperare.','Spiega perché la procedura non va presentata come cura universale di ogni metamorfosi.'],
- 'Il piano identifica bersaglio e limiti della formula e assegna l’intervento a chi possiede la preparazione necessaria.',
- 'La formula è indicata per un animale che non deriva dalla trasfigurazione di un essere umano?',
- 'No. Il riferimento la riserva al recupero della forma di esseri umani trasfigurati.','19, cap. 3'],
- ['La dote che nasce con il mago','Metamorphomagus e conclusione del volume',
- 'Il Metamorphomagus possiede fin dalla nascita una rara capacità di modificare il proprio aspetto senza bacchetta. Non apprende questa dote nello stesso modo in cui si studia una formula e non diventa automaticamente Animagus.',
- 'Lineamenti, colorazione e parti dell’aspetto possono mutare; controllo emotivo e pratica aiutano a governare la capacità. Il riferimento distingue la modifica dell’anatomia esterna dall’acquisizione di nuove funzioni interne: imitare un tratto animale non equivale a possederne tutte le capacità.',
- 'L’Animagus assume una forma animale completa e unica; il Metamorphomagus varia il proprio aspetto umano senza diventare per questo un animale completo. Il percorso si conclude con un confronto motivato fra trasformazione, evocazione, animazione, abilità e condizione ereditaria: conoscere la differenza è il risultato delle sette annualità.',
- 'Schede degli argomenti dei sette anni e quaderno personale.',
- ['Confronta origine, uso della bacchetta e risultato di Animagus e Metamorphomagus.','Spiega perché una branchia apparente non dimostra la capacità di respirare sott’acqua.','Scegli un esempio per ciascun ramo studiato e motivane classificazione e limiti.'],
- 'L’allievo distingue dote innata e abilità appresa e conclude il percorso con una classificazione ragionata.',
- 'Modificare l’aspetto fino a somigliare a un’altra persona equivale a cambiare la propria identità originaria?',
- 'No. L’apparenza muta, ma non dimostra il cambiamento dell’identità o dell’essenza originaria.','19–20, cap. 4']
-].map((l,i)=>({id:i+1,year:Math.floor(i/4)+1,week:Math.floor(i%4/2)+1,meeting:i%4+1,title:l[0],subtitle:l[1],theory:l.slice(2,5),materials:l[5],steps:l[6],check:l[7],question:l[8],answer:l[9],source:l[10]}));
+const LESSONS=[
+  {
+    "id": 1,
+    "year": 1,
+    "week": 1,
+    "meeting": 1,
+    "title": "La disciplina della forma",
+    "subtitle": "Fondamenti, concentrazione e cinque parametri",
+    "theory": [
+      "La Trasfigurazione modifica la forma e le proprietà della materia attraverso un progetto preciso. Prima di impugnare la bacchetta, il trasfiguratore osserva lo stato iniziale, definisce il risultato e decide come verificarlo. Una somiglianza approssimativa non basta: il risultato deve corrispondere all’intenzione.",
+      "Cinque parametri guidano la visualizzazione. Lo spazio descrive le dimensioni; la struttura comprende forma e consistenza; il colore identifica la tinta; la tonalità ne definisce sfumature e luminosità. L’essenza, nel modello del manuale, rimane quella del soggetto originario. La concentrazione governa questi parametri, senza costituirne un sesto.",
+      "Il primo anno introduce Colovaria, Aguamenti e Avis, secondo l’assegnazione delle lezioni della scuola. Il percorso procede dall’osservazione alla variazione cromatica, quindi all’acqua e alle forme aviarie. Non si aggiungono costi, tempi o vantaggi magici che non siano descritti dall’insegnamento effettivo."
+    ],
+    "materials": "Un oggetto semplice, una pergamena e una scheda dei cinque parametri.",
+    "steps": [
+      "Descrivi dimensioni, forma, consistenza e tinta del bersaglio senza modificarlo.",
+      "Compila cinque righe, una per parametro; distingui ciò che cambia da ciò che deve restare invariato.",
+      "Progetta una modifica del solo colore e confrontala con una modifica della struttura."
+    ],
+    "check": "Lo studente distingue i cinque parametri e presenta un risultato atteso che il docente possa verificare.",
+    "question": "Una scatola diventa blu senza cambiare forma: quale parametro è stato modificato?",
+    "answer": "Il colore. Dimensioni e struttura devono rimanere quelle previste; la tonalità va confrontata con la finitura richiesta.",
+    "source": "2–3, fondamenti. Ordinamento delle formule: lezioni della scuola, primo anno."
+  },
+  {
+    "id": 2,
+    "year": 1,
+    "week": 1,
+    "meeting": 2,
+    "title": "Colovaria",
+    "subtitle": "Il governo del colore",
+    "theory": [
+      "Colovaria è la formula dedicata al mutamento cromatico. L’esercizio comincia scegliendo una tinta riconoscibile su un oggetto semplice: una sola modifica permette di osservare il risultato senza confonderlo con cambiamenti di forma o dimensione.",
+      "Colore e tonalità devono essere distinti. Il colore è la tinta generale; la tonalità riguarda gradazioni, luminosità e sfumature. Un oggetto può assumere il colore desiderato e conservare tuttavia zone irregolari, che richiedono una nuova osservazione prima di ripetere il tentativo.",
+      "La formula è collocata al primo anno nelle lezioni della scuola. La pratica conserva il bersaglio iniziale e modifica soltanto quanto stabilito con il docente. Non si deducono dalla variazione cromatica cambiamenti di materiale, poteri aggiuntivi o durata illimitata. Gesto e pronuncia vengono appresi nella dimostrazione."
+    ],
+    "materials": "Un oggetto neutro predisposto dal docente e un riferimento cromatico.",
+    "steps": [
+      "Annota il colore iniziale e scegli una tinta finale precisa.",
+      "Visualizza la colorazione, mantenendo invariati spazio e struttura; esegui Colovaria secondo la dimostrazione.",
+      "Confronta le diverse superfici del risultato e descrivi eventuali zone rimaste del colore iniziale."
+    ],
+    "check": "La tinta corrisponde al progetto, la superficie è coerente e il bersaglio conserva forma e dimensioni.",
+    "question": "Un oggetto cambia colore ma diventa anche più grande: il progetto cromatico è stato rispettato?",
+    "answer": "No. Un cambiamento di spazio non previsto costituisce una deviazione, anche quando la tinta è corretta.",
+    "source": "2–3, parametri. Formula e anno: lezioni della scuola, voce Colovaria."
+  },
+  {
+    "id": 3,
+    "year": 1,
+    "week": 2,
+    "meeting": 3,
+    "title": "Aguamenti",
+    "subtitle": "Acqua, direzione e controllo",
+    "theory": [
+      "Aguamenti viene studiato nel primo anno di Trasfigurazione, come stabilito dalle lezioni della scuola. La formula è associata alla produzione di acqua: il suo uso didattico mette al centro la direzione dell’effetto e la capacità di mantenere il controllo sul risultato.",
+      "Il lavoro si prepara con un recipiente e una zona sgombra. La destinazione dell’acqua deve essere individuata prima dell’esecuzione; la supervisione del docente accompagna avvio, controllo e conclusione dell’effetto. Non occorre aumentare la quantità per dimostrare una migliore padronanza.",
+      "Questo incontro collega l’osservazione ai limiti della magia. La presenza di acqua non consente di attribuire alla formula proprietà curative o potenziamenti non descritti. Pronuncia, gesto e controllo dell’intensità si apprendono nella dimostrazione del docente: il progetto deve restare commisurato al compito assegnato."
+    ],
+    "materials": "Recipiente predisposto dal docente e spazio di lavoro libero.",
+    "steps": [
+      "Definisci il punto d’arrivo dell’acqua e controlla che non vi siano persone o materiali sul percorso.",
+      "Segui la dimostrazione di Aguamenti; svolgi un tentativo guidato concentrandoti sulla direzione.",
+      "Descrivi dove è arrivato l’effetto e se il bersaglio concordato è stato rispettato."
+    ],
+    "check": "L’allievo controlla il punto d’arrivo e riferisce il risultato senza inventare proprietà o effetti aggiuntivi.",
+    "question": "Produrre più acqua del necessario dimostra automaticamente una maggiore efficacia?",
+    "answer": "No. L’efficacia dipende dalla corrispondenza con il compito assegnato e dal controllo, non dalla quantità esibita.",
+    "source": "Lezioni della scuola, primo anno, voce Aguamenti. Attività guidata proposta per questa edizione."
+  },
+  {
+    "id": 4,
+    "year": 1,
+    "week": 2,
+    "meeting": 4,
+    "title": "Avis",
+    "subtitle": "La forma evocata e i suoi limiti",
+    "theory": [
+      "Avis fa apparire un piccolo stormo di uccelli dalla bacchetta. Le lezioni della scuola lo assegnano al primo anno di Trasfigurazione. Si studia come effetto evocativo: non si parte da un oggetto che viene trasformato davanti all’osservatore.",
+      "La visualizzazione considera proporzioni, ali, becco e piumaggio. Colore e tonalità contribuiscono alla definizione dell’aspetto, mentre la concentrazione sostiene la coerenza dell’insieme. Il confronto con Avifors verrà approfondito nel terzo anno: Avifors modifica un bersaglio già presente, Avis produce un’apparizione.",
+      "Il manuale descrive le forme evocate come temporanee e non come creazione di vita naturale. Nel quadro didattico adottato, i limiti di Gamp ricordano che somiglianza non significa autenticità: denaro, cibo, vita, informazioni e amore non si ottengono semplicemente imitandone l’apparenza. L’ultimo incontro conclude le due settimane del primo anno."
+    ],
+    "materials": "Area libera per la dimostrazione e scheda di osservazione delle forme aviarie.",
+    "steps": [
+      "Descrivi una forma aviaria semplice e individua le parti che devono essere riconoscibili.",
+      "Osserva Avis e annota origine, forma e presenza temporanea dell’effetto, senza usarlo contro i compagni.",
+      "Confronta Colovaria, Aguamenti e Avis: per ciascuno indica il risultato atteso e il controllo esercitato."
+    ],
+    "check": "Lo studente distingue cambiamento cromatico, acqua e apparizione di volatili e riconosce i limiti del risultato.",
+    "question": "La comparsa di uccelli dimostra che è stata trasformata una materia già presente?",
+    "answer": "No. Bisogna conoscere l’origine dell’effetto: Avis viene descritto come apparizione, mentre Avifors trasforma un bersaglio.",
+    "source": "9, Avis; 4–5, Gamp. Collocazione al primo anno: lezioni della scuola."
+  },
+  {
+    "id": 5,
+    "year": 2,
+    "week": 1,
+    "meeting": 1,
+    "title": "Dall’oggetto all’ago",
+    "subtitle": "Trasfigurazione inanimata · Acutus",
+    "theory": [
+      "La Trasfigurazione inanimata parte da un soggetto privo di vita naturale. Può condurre a un altro oggetto oppure a una forma animata apparente. In entrambi i casi, secondo il modello del volume, l’essenza resta quella di partenza.",
+      "Acutus produce un piccolo ago. Occorre visualizzare un corpo sottile, un’estremità appuntita e una cruna riconoscibile: il colore metallico da solo non basta. La riduzione dello spazio e la precisione della struttura devono essere progettate insieme.",
+      "Una punta non rende automaticamente riuscita la trasfigurazione: l’ago deve avere proporzioni coerenti e una superficie uniforme. Si lavora su un vassoio e si osserva il risultato senza portarlo vicino al viso."
+    ],
+    "materials": "Piccolo oggetto predisposto dal docente, vassoio e scheda dei parametri.",
+    "steps": [
+      "Descrivi il bersaglio iniziale e disegna l’ago con punta e cruna.",
+      "Indica quali parametri cambieranno e quali rimarranno invariati.",
+      "Esegui Acutus sotto guida; confronta il risultato con il disegno senza maneggiarne la punta."
+    ],
+    "check": "Punta, corpo e cruna sono distinguibili; dimensioni e materiale corrispondono al progetto.",
+    "question": "Ottieni una sottile barretta d’argento priva di cruna: che cosa manca?",
+    "answer": "La struttura funzionale dell’ago; il colore e la sottigliezza non sono sufficienti.",
+    "source": "5, Acutus"
+  },
+  {
+    "id": 6,
+    "year": 2,
+    "week": 1,
+    "meeting": 2,
+    "title": "Apparenza e consistenza",
+    "subtitle": "Malum e Gommosus",
+    "theory": [
+      "Malum trasforma un oggetto in una mela apparente, non commestibile. Buccia, profilo e sfumature danno verosimiglianza, ma l’essenza iniziale non diventa quella di un alimento. Questo esempio applica il limite già studiato nel primo anno.",
+      "Gommosus rende morbida ed elastica una superficie o un oggetto. Qui la modifica centrale riguarda la consistenza della struttura, mentre il profilo e la colorazione possono restare riconoscibili. Le due formule mostrano che una trasformazione può essere evidente alla vista oppure rilevante soprattutto per le proprietà del materiale.",
+      "Il confronto va eseguito su bersagli distinti, evitando di sovrapporre effetti senza averli prima compresi. Nel laboratorio si privilegia Gommosus; Malum viene osservato in dimostrazione e descritto nella scheda."
+    ],
+    "materials": "Due campioni separati e identificati; uno riservato alla dimostrazione di Malum.",
+    "steps": [
+      "Annota quali proprietà rendono credibile una mela e perché non ne provano la commestibilità.",
+      "Su un campione predisposto, progetta una sola modifica della consistenza.",
+      "Applica Gommosus sotto guida e confronta la risposta del materiale con quella iniziale."
+    ],
+    "check": "L’allievo distingue forma, consistenza e proprietà autentiche senza considerare commestibile il risultato di Malum.",
+    "question": "Un campione mantiene colore e sagoma ma diventa elastico: la trasformazione è fallita?",
+    "answer": "Non necessariamente: se questo era il progetto di Gommosus, il parametro modificato è la struttura.",
+    "source": "5–6, Malum e Gommosus"
+  },
+  {
+    "id": 7,
+    "year": 2,
+    "week": 2,
+    "meeting": 3,
+    "title": "La figura animata",
+    "subtitle": "Vermiculus, Snufflifors e Incarcifors",
+    "theory": [
+      "Vermiculus e Snufflifors conducono da un piccolo oggetto a una forma animale apparente. La differenza rispetto all’oggetto trasformato in un altro oggetto sta soprattutto nella complessità della struttura: segmenti, zampe, coda e rivestimento richiedono una visualizzazione distinta.",
+      "Snufflifors produce una figura di topo e chiede maggiore cura nei dettagli rispetto a una forma vermiforme. Nessuno dei due casi dimostra la creazione di vita naturale. La durata e la stabilità vanno osservate, senza attribuire al risultato emozioni o autonomia non accertate.",
+      "Incarcifors trasforma un oggetto in una gabbia: non la evoca dal nulla. Sbarre, base e chiusura devono adattarsi al progetto. È la formula principale dell’incontro, perché permette di verificare direttamente spazio e struttura senza ricorrere a un bersaglio vivente."
+    ],
+    "materials": "Oggetto semplice, disegno di una piccola gabbia; figure animali in dimostrazione.",
+    "steps": [
+      "Confronta le difficoltà di una forma vermiforme e di un topo sulla scheda dei parametri.",
+      "Disegna una gabbia con base, sbarre e chiusura; individua l’oggetto da trasformare.",
+      "Esegui Incarcifors sul bersaglio predisposto e verifica la completezza della struttura."
+    ],
+    "check": "La gabbia deriva da un bersaglio preciso e conserva proporzioni e chiusura coerenti.",
+    "question": "Quale differenza separa Incarcifors da una formula che fa apparire corde dalla bacchetta?",
+    "answer": "Incarcifors trasforma materia già presente; l’apparizione di corde appartiene all’evocazione.",
+    "source": "6–7"
+  },
+  {
+    "id": 8,
+    "year": 2,
+    "week": 2,
+    "meeting": 4,
+    "title": "Valutare una trasformazione",
+    "subtitle": "Feraverto, Inferacus e le tre caratteristiche",
+    "theory": [
+      "Potenza, durata ed efficacia descrivono aspetti diversi del risultato. La potenza sostiene la coesione della forma; la durata indica per quanto tempo l’effetto rimane attivo; l’efficacia esprime quanto il risultato corrisponde al progetto.",
+      "Feraverto trasforma un piccolo animale in un calice. Nel quadro del manuale, il liquido apparente non va bevuto. Un calice che conserva piume è un esempio di efficacia incompleta, anche se rimane stabile per un certo tempo.",
+      "Inferacus trasforma un riccio o un porcospino in un portaspilli: corpo e aculei devono essere ripensati insieme. Gli esempi su animali vengono affidati al docente; l’allievo conclude l’anno con un’analisi diagnostica e con il confronto fra i parametri iniziali e finali."
+    ],
+    "materials": "Schede illustrate di risultati completi e incompleti; dimostrazione del docente.",
+    "steps": [
+      "Osserva un calice con residui della forma iniziale e descrivi il difetto.",
+      "Separa il giudizio sull’efficacia da quello sulla durata.",
+      "Confronta Feraverto e Inferacus e indica che cosa resta invariato nell’essenza."
+    ],
+    "check": "Il giudizio finale distingue le tre caratteristiche e motiva almeno un difetto osservabile.",
+    "question": "Una trasformazione dura a lungo, ma non corrisponde alla forma richiesta: quale caratteristica è insufficiente?",
+    "answer": "L’efficacia. Una lunga durata non rende corretto un risultato difettoso.",
+    "source": "7–8"
+  },
+  {
+    "id": 9,
+    "year": 3,
+    "week": 1,
+    "meeting": 1,
+    "title": "Ritrovare la forma iniziale",
+    "subtitle": "Detrasfigurazione · Reparifarge",
+    "theory": [
+      "La Detrasfigurazione riguarda il ripristino o la correzione degli effetti trasfigurativi. Il riferimento essenziale resta la forma di partenza: senza conoscerla è difficile distinguere un recupero corretto da un’ulteriore modifica.",
+      "Reparifarge è presentato dal volume come la formula che restituisce la forma iniziale a una trasfigurazione mal riuscita. Chi ha eseguito il primo tentativo possiede spesso un vantaggio: conosce il bersaglio e il progetto che non è stato realizzato.",
+      "Non si devono considerare tutte le formule di cessazione intercambiabili. Prima di intervenire occorre riconoscere la natura dell’effetto e affidare al docente i casi complessi. L’esercizio di oggi usa solo un oggetto trasformato in modo incompleto e predisposto per il ripristino."
+    ],
+    "materials": "Oggetto di prova, descrizione o disegno del suo stato originario.",
+    "steps": [
+      "Ricostruisci i cinque parametri iniziali prima di toccare il risultato incompleto.",
+      "Individua e descrivi le parti che non corrispondono alla forma originaria.",
+      "Esegui Reparifarge sotto guida e confronta nuovamente il bersaglio con la scheda."
+    ],
+    "check": "Il ripristino corrisponde allo stato documentato e non lascia modifiche evidenti.",
+    "question": "Perché il disegno iniziale è utile anche a chi non ha lanciato la prima formula?",
+    "answer": "Fornisce un riferimento verificabile per ricostruire i parametri della forma da recuperare.",
+    "source": "8, cap. 1"
+  },
+  {
+    "title": "Un oggetto, due forme",
+    "subtitle": "Lapifors e Avifors",
+    "theory": [
+      "Lo studio confronta due risultati ottenuti da oggetti inanimati. Il bersaglio resta parte del progetto: osservare una figura animale non significa aver creato un animale naturale.",
+      "Lapifors: Trasforma un oggetto in una forma di coniglio. Nel terzo anno si lavora soltanto su piccoli oggetti predisposti. Avifors: Trasforma un oggetto presente in una forma di volatile. La pratica del terzo anno usa bersagli inanimati.",
+      "Le prove usano piccoli oggetti predisposti dal docente. Il confronto con Avis già studiato distingue trasformazione ed evocazione; nessun esercizio riguarda il corpo dei compagni."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "La stessa forma finale dimostra che la difficoltà iniziale fosse uguale?",
+    "answer": "No. Conoscere il risultato non basta: conta anche il bersaglio di partenza.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 10,
+    "year": 3,
+    "meeting": 2,
+    "week": 1
+  },
+  {
+    "title": "Figure, luce e fiori",
+    "subtitle": "Orchideus, Farfallus Explodit e Chartanimus",
+    "theory": [
+      "Una manifestazione ornamentale permette di studiare forma, colore e definizione senza cercare un vantaggio offensivo. Farfalle luminose e figure di carta non diventano esplosivi o animali autonomi.",
+      "Orchideus: Fa apparire un mazzo di fiori dalla bacchetta. Nel modello del corso il bouquet è temporaneo. Farfallus Explodit: Nel riferimento produce farfalle luminose, descritte come effetto capace di distrarre e rendere riconoscibile la posizione di chi lo evoca.",
+      "Gli allievi progettano un risultato semplice e confrontano le schede. Il bouquet è una manifestazione temporanea; la figura cartacea conserva la sua materia e non acquista volontà."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "La comparsa di fiori dimostra che sia nata una pianta coltivabile?",
+    "answer": "No. Nel modello del volume si studia un’apparizione temporanea, distinta dalla crescita naturale.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 11,
+    "year": 3,
+    "meeting": 3,
+    "week": 2
+  },
+  {
+    "title": "Il colore dei capelli",
+    "subtitle": "Crinus Muto e le modifiche circoscritte",
+    "theory": [
+      "Una variazione cromatica è distinta da una trasformazione completa del corpo. Il terzo anno considera ciocche, sfumature e risultato osservabile senza mutare l’identità del soggetto.",
+      "Crinus Muto: Cambia il colore dei capelli. È una modifica circoscritta dell’aspetto, affrontata nel quadro della Trasfigurazione umana.",
+      "La dimostrazione del docente riguarda soltanto il colore dei capelli e un modello predisposto. Il lavoro su tavola prepara l’osservazione; non abilita a imitare lineamenti o voce di altre persone."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Saper cambiare il colore dei capelli dimostra padronanza dell’intera anatomia?",
+    "answer": "No. È un compito circoscritto, con parametri e difficoltà specifici.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 12,
+    "year": 3,
+    "meeting": 4,
+    "week": 2
+  },
+  {
+    "id": 13,
+    "year": 4,
+    "week": 1,
+    "meeting": 1,
+    "title": "La materia di pietra",
+    "subtitle": "Litotrasfigurazione · Duro",
+    "theory": [
+      "La litotrasfigurazione comprende trasformazioni nelle quali la pietra compare come materiale iniziale o finale. Il termine identifica una relazione con la materia, non un’autorizzazione a modificare indiscriminatamente qualsiasi bersaglio.",
+      "Duro indurisce o rende pietroso l’oggetto colpito. Nel modello del riferimento, lo spazio resta invariato e l’attenzione si concentra sulla consistenza. La somiglianza cromatica con la pietra non dimostra da sola che il materiale sia stato trasformato correttamente.",
+      "La complessità aumenta con le dimensioni del bersaglio. Il laboratorio usa un campione piccolo e separato dagli arredi: occorre distinguere il progetto intenzionale dagli effetti che una modifica della consistenza avrebbe sull’uso quotidiano dell’oggetto."
+    ],
+    "materials": "Campione piccolo predisposto dal docente e supporto di osservazione.",
+    "steps": [
+      "Annota forma, colore e consistenza iniziali.",
+      "Progetta l’indurimento senza modificare le dimensioni del campione.",
+      "Osserva Duro in esecuzione guidata e verifica quali proprietà sono cambiate."
+    ],
+    "check": "La descrizione distingue consistenza e apparenza e non attribuisce cambiamenti a parametri rimasti invariati.",
+    "question": "Un campione è grigio come una pietra ma ancora flessibile: quale verifica manca?",
+    "answer": "La verifica della consistenza, cioè della modifica strutturale richiesta.",
+    "source": "10–11, litotrasfigurazione e Duro"
+  },
+  {
+    "title": "Scale e percorsi",
+    "subtitle": "Glisseo su un modello",
+    "theory": [
+      "Cambiare la struttura di una scala ne modifica l’uso anche quando occupa lo stesso spazio. Lo studio del quarto anno confronta gradini e piano inclinato in un modello, senza intervenire sui passaggi della scuola.",
+      "Glisseo: Trasforma una scala in uno scivolo, modificando la struttura e la funzione della superficie.",
+      "Il docente stabilisce il modello e il ripristino. La classe descrive come cambino appoggi e percorso e perché una trasformazione in uno spazio frequentato richieda responsabilità diverse."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Se l’area occupata resta simile, la trasformazione è irrilevante?",
+    "answer": "No. La funzione e le condizioni del movimento cambiano profondamente.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 14,
+    "year": 4,
+    "meeting": 2,
+    "week": 1
+  },
+  {
+    "title": "Unire le superfici",
+    "subtitle": "Epoximise e la zona di contatto",
+    "theory": [
+      "L’adesione fra due oggetti riguarda una zona definita. La riuscita non richiede di estendere l’effetto a tutto ciò che si trova vicino.",
+      "Epoximise: Fa aderire due oggetti attraverso una zona di contatto, unendoli secondo l’effetto descritto dal riferimento.",
+      "La pratica usa soltanto campioni inanimati. Non si incollano persone, indumenti indossati o uscite; la scheda descrive il punto di contatto e le condizioni di separazione concordate con il docente."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Accostare gli oggetti dimostra già una congiunzione riuscita?",
+    "answer": "No. Bisogna verificare il legame nella zona prevista.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 15,
+    "year": 4,
+    "meeting": 3,
+    "week": 2
+  },
+  {
+    "title": "Dimensioni degli oggetti",
+    "subtitle": "Engorgio e Reducio",
+    "theory": [
+      "Le dimensioni modificano ingombro e appoggi, non attribuiscono nuove proprietà magiche. Il confronto fra aumento e riduzione riguarda un oggetto comune riconoscibile.",
+      "Engorgio: Ingrandisce il bersaglio. Nel progetto si osservano soprattutto dimensioni e proporzioni. Reducio: Riduce le dimensioni del bersaglio; viene confrontato con Engorgio e con il ritorno alle proporzioni previste.",
+      "Il quarto anno non comprende variazioni delle dimensioni delle persone. Ogni prova comincia dalle proporzioni originarie e considera spazio disponibile, sostegni e ritorno al risultato previsto."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Un oggetto più grande ha automaticamente nuovi poteri?",
+    "answer": "No. Il cambiamento di dimensione non dimostra proprietà ulteriori.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 16,
+    "year": 4,
+    "meeting": 4,
+    "week": 2
+  },
+  {
+    "id": 17,
+    "year": 5,
+    "week": 1,
+    "meeting": 1,
+    "title": "Portare all’esistenza",
+    "subtitle": "Evocazione ed evanescenza",
+    "theory": [
+      "L’evocazione fa apparire un oggetto senza trasformare davanti all’osservatore un bersaglio già individuato. Il riferimento la pone in relazione opposta all’evanescenza. Per progettare un’apparizione occorre conoscere in anticipo struttura, spazio e dettagli di ciò che si desidera ottenere.",
+      "Gli oggetti evocati non sono considerati permanenti. La loro presenza temporanea va distinta dalla creazione di vita o dalla produzione di risorse autentiche senza limiti. Restano validi i confini discussi nei fondamenti.",
+      "Un allievo deve saper ricostruire la sequenza dell’effetto: c’era un bersaglio che è cambiato, oppure è apparso un nuovo oggetto? La lezione apre il quinto anno con progetti e classificazioni, senza aggiungere formule di evanescenza non fornite dal libro."
+    ],
+    "materials": "Casi scritti di trasformazione, evocazione e scomparsa.",
+    "steps": [
+      "Classifica tre scene indicando il punto di partenza di ciascun effetto.",
+      "Progetta un piccolo oggetto evocato descrivendone tutti i parametri osservabili.",
+      "Spiega quali prove useresti per seguirne presenza e durata."
+    ],
+    "check": "L’allievo distingue apparizione, trasformazione e scomparsa senza attribuire permanenza automatica all’effetto.",
+    "question": "Un oggetto compare sul tavolo: la sua comparsa dimostra che durerà per sempre?",
+    "answer": "No. Nel riferimento l’evocazione produce effetti temporanei da osservare e controllare.",
+    "source": "12–13, evocazione"
+  },
+  {
+    "title": "Evocazione e contenimento",
+    "subtitle": "Incarcerous e il rilascio",
+    "theory": [
+      "Le funi possono contenere un bersaglio, ma il contenimento deve avere uno scopo e una conclusione. Evocare non significa poter trattenere chiunque.",
+      "Incarcerous: Fa apparire funi destinate a legare o contenere il bersaglio. Il catalogo della scuola usa la denominazione Incarcerous.",
+      "La dimostrazione usa una sagoma o un oggetto predisposto. Si definiscono disposizione, cessazione e rilascio prima della prova. Il confronto con DCAO approfondisce l’uso della stessa formula e non costituisce un secondo apprendimento."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Incarcerous e Incarcifors producono lo stesso tipo di intervento?",
+    "answer": "No. Il primo evoca funi; il secondo trasforma materia presente in una gabbia.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 18,
+    "year": 5,
+    "meeting": 2,
+    "week": 1
+  },
+  {
+    "title": "Il capo e la zucca",
+    "subtitle": "Melofors: descrivere prima di classificare",
+    "theory": [
+      "Una zucca attorno al capo e la trasformazione della testa sono ipotesi differenti. La prima può ostacolare la percezione; la seconda riguarda direttamente l’anatomia e non è una prova ordinaria del quinto anno.",
+      "Melofors: È associato alla comparsa di una testa di zucca o di una zucca che avvolge il capo. Il riferimento propone due spiegazioni del meccanismo.",
+      "La lezione si svolge su tavola. Si ricostruiscono bersaglio e risultato senza dedurre una trasformazione completa dall’aspetto finale, e si assegna al docente la valutazione di un eventuale ripristino."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Vedere una zucca prova che la testa sia stata trasformata?",
+    "answer": "No. Potrebbe trattarsi di un involucro apparso attorno al capo: servono informazioni sull’origine dell’effetto.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 19,
+    "year": 5,
+    "meeting": 3,
+    "week": 2
+  },
+  {
+    "title": "Progettare un’evocazione",
+    "subtitle": "Struttura, durata e conclusione",
+    "theory": [
+      "Un progetto di evocazione deve distinguere la comparsa di una forma dalla sua persistenza e dalla possibilità di interazione con il luogo. Un oggetto apparso non è per questo una risorsa illimitata.",
+      "Prima della prova si descrivono struttura del risultato, spazio occupato e relazione con gli oggetti presenti. L’apparizione di una forma non garantisce che ogni sua proprietà sia identica a quella di un oggetto naturale.",
+      "Gli allievi confrontano i risultati ordinari già studiati e preparano una scheda con scopo, osservazioni e conclusione della dimostrazione. Non aggiungono proprietà o capacità al manufatto soltanto perché la forma le suggerisce."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Che cosa deve essere definito prima dell’esercizio?",
+    "answer": "Bersaglio, risultato necessario e modo di verificare ciò che è accaduto.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 20,
+    "year": 5,
+    "meeting": 4,
+    "week": 2
+  },
+  {
+    "title": "Il corpo e le conseguenze",
+    "subtitle": "Densaugeo e Inflatus: confronto teorico",
+    "theory": [
+      "La variazione di una parte anatomica può compromettere equilibrio e funzione. Le fatture che alterano denti o volume vengono riconosciute attraverso descrizioni, senza essere esercizi estetici del corso.",
+      "Densaugeo: Fa crescere i denti del bersaglio. Il cambiamento riguarda una parte del corpo e può interferire con le sue funzioni. Inflatus: Gonfia il bersaglio aumentandone il volume. Il riferimento lo descrive come un effetto offensivo, trattato soltanto in teoria.",
+      "Non si svolgono prove sui corpi degli allievi. Si distingue il riconoscimento di una fattura dal suo impiego offensivo e si indica quando richiedere l’intervento del docente e dei guaritori."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Il fatto che cambi soltanto una parte del corpo rende semplice la valutazione?",
+    "answer": "No. Occorre considerare le relazioni con le altre strutture e con le funzioni del corpo.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 21,
+    "year": 6,
+    "meeting": 1,
+    "week": 1
+  },
+  {
+    "title": "Il modello draconico",
+    "subtitle": "Draconifors: animazione circoscritta",
+    "theory": [
+      "Una figura con ali e coda richiede un progetto coordinato del movimento. La complessità del modello non concede le capacità di un drago naturale.",
+      "Draconifors: Anima una figura draconica secondo il modello studiato, senza trasformarla in un vero drago.",
+      "La dimostrazione è supervisionata e limitata a un modello predisposto. Non si attribuiscono fuoco, forza eccezionale o capacità di combattimento alla sola forma draconica."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Una figura piccola è necessariamente facile da animare?",
+    "answer": "No. La complessità dipende anche dal numero e dalla relazione delle parti da governare.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 22,
+    "year": 6,
+    "meeting": 2,
+    "week": 1
+  },
+  {
+    "title": "Copia e autenticità",
+    "subtitle": "Geminio su oggetti comuni",
+    "theory": [
+      "Una copia può somigliare all’originale senza sostituirne autenticità, provenienza o incantamenti. La lezione distingue l’aspetto di un duplicato dal valore e dalla funzione dell’oggetto originale.",
+      "Geminio: Produce una copia di un oggetto. Nel riferimento il duplicato ne riprende l’aspetto senza acquisire automaticamente valore e proprietà magiche dell’originale.",
+      "La pratica usa oggetti comuni non incantati. Valuta, documenti e manufatti speciali non sono materiali di esercitazione; una copia non viene offerta o registrata come un originale."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Una copia visivamente perfetta garantisce ogni funzione dell’originale?",
+    "answer": "No. La somiglianza osservata non dimostra proprietà non verificate.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 23,
+    "year": 6,
+    "meeting": 3,
+    "week": 2
+  },
+  {
+    "title": "La dimensione del vivente",
+    "subtitle": "Diminuendo e i limiti dell’intervento",
+    "theory": [
+      "La taglia di un essere vivente è parte della sua anatomia e delle sue relazioni con l’ambiente. Ridurla richiede una preparazione distinta dalla variazione di un oggetto.",
+      "Diminuendo: Nel riferimento riduce il bersaglio ed è richiamato nel confronto con soggetti animati.",
+      "Il sesto anno svolge confronto teorico e osservazione del docente. Nessuno studente rimpicciolisce liberamente i compagni; prima di una dimostrazione specialistica devono essere considerati condizioni del soggetto e ripristino."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Un effetto simile autorizza a usare indifferentemente due formule?",
+    "answer": "No. Occorre conoscere bersaglio ammesso, contesto e condizioni insegnate.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 24,
+    "year": 6,
+    "meeting": 4,
+    "week": 2
+  },
+  {
+    "title": "Dare moto a un manufatto",
+    "subtitle": "Piertotum Locomotor",
+    "theory": [
+      "L’animazione avanzata coordina struttura, comando e conclusione del movimento. Un manufatto che obbedisce non ha acquisito una volontà naturale.",
+      "Piertotum Locomotor: Anima statue o armature e ne permette il movimento secondo il comando impartito.",
+      "Il docente predispone un singolo manufatto e un compito circoscritto. L’esercizio non autorizza gli studenti a dirigere i guardiani della scuola o a mettere in moto un insieme di armature."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Un manufatto che esegue un comando ha acquisito volontà propria?",
+    "answer": "No. Il movimento osservato non dimostra coscienza o vita naturale.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 25,
+    "year": 7,
+    "meeting": 1,
+    "week": 1
+  },
+  {
+    "title": "Trasfigurazione umana e ripristino",
+    "subtitle": "Forme complete e studio specialistico",
+    "theory": [
+      "Le mutazioni complete richiedono di confrontare anatomia iniziale, risultato, comunicazione e ritorno alla forma originaria. Il settimo anno ne riconosce la complessità senza confondere una descrizione con padronanza pratica.",
+      "Le schede distinte descrivono ciascuna formula. Una somiglianza del risultato non rende equivalenti origine, bersaglio e possibilità di ripristino.",
+      "Le attività ordinarie sono teoriche e su tavola. Le dimostrazioni corporee sono affidate al docente specialista; nessun allievo impone trasformazioni ai compagni o presume che ogni effetto sia annullabile con la stessa formula."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Un rivestimento di piume basta a descrivere una trasformazione completa?",
+    "answer": "No. Devono essere considerate l’intera struttura e le condizioni del soggetto.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 26,
+    "year": 7,
+    "meeting": 2,
+    "week": 1
+  },
+  {
+    "title": "Identità, abilità e maledizioni",
+    "subtitle": "Animagus, licantropo e Maledictus",
+    "theory": [
+      "L’Animagus ha appreso una trasformazione animale attraverso studio e pratica avanzati. La forma è una sola e non viene scelta a piacimento. Nella trasformazione conserva la propria mente; la capacità non nasce dal completamento di una lezione scolastica e richiede il percorso e la registrazione previsti dal Ministero.",
+      "La licantropia riguarda una condizione diversa per origine e controllo. Il Maledictus è portatore di una maledizione del sangue: la possibilità di alternare le forme può perdersi fino alla trasformazione definitiva. Una somiglianza esteriore non permette di confondere le tre condizioni.",
+      "L’incontro è teorico. Gli allievi confrontano origine, volontarietà e reversibilità senza intraprendere rituali, acquisire doti o attribuire una condizione dal solo aspetto. La lezione successiva distingue queste categorie dalla capacità innata del Metamorphomagus."
+    ],
+    "materials": "Tavole del bersaglio, oggetti comuni predisposti e schede di osservazione.",
+    "steps": [
+      "Descrivere il bersaglio e il risultato richiesto prima di scegliere la formula.",
+      "Confrontare le schede e la dimostrazione predisposta dal docente, rispettando i limiti della lezione.",
+      "Annotare il risultato e motivare quando interrompere l’esercizio."
+    ],
+    "check": "Distinguere effetto, bersaglio e condizioni dell’esercizio; rispettare il limite fra studio e pratica.",
+    "question": "Che cosa deve essere definito prima dell’esercizio?",
+    "answer": "Bersaglio, risultato necessario e modo di verificare ciò che è accaduto.",
+    "source": "Edmund Valemont · Appunti per il corso di Trasfigurazione",
+    "id": 27,
+    "year": 7,
+    "meeting": 3,
+    "week": 2
+  },
+  {
+    "id": 28,
+    "year": 7,
+    "week": 2,
+    "meeting": 4,
+    "title": "La dote che nasce con il mago",
+    "subtitle": "Metamorphomagus e conclusione del volume",
+    "theory": [
+      "Il Metamorphomagus possiede fin dalla nascita una rara capacità di modificare il proprio aspetto senza bacchetta. Non apprende questa dote nello stesso modo in cui si studia una formula e non diventa automaticamente Animagus.",
+      "Lineamenti, colorazione e parti dell’aspetto possono mutare; controllo emotivo e pratica aiutano a governare la capacità. Il riferimento distingue la modifica dell’anatomia esterna dall’acquisizione di nuove funzioni interne: imitare un tratto animale non equivale a possederne tutte le capacità.",
+      "L’Animagus assume una forma animale completa e unica; il Metamorphomagus varia il proprio aspetto umano senza diventare per questo un animale completo. Il percorso si conclude con un confronto motivato fra trasformazione, evocazione, animazione, abilità e condizione ereditaria: conoscere la differenza è il risultato delle sette annualità."
+    ],
+    "materials": "Schede degli argomenti dei sette anni e quaderno personale.",
+    "steps": [
+      "Confronta origine, uso della bacchetta e risultato di Animagus e Metamorphomagus.",
+      "Spiega perché una branchia apparente non dimostra la capacità di respirare sott’acqua.",
+      "Scegli un esempio per ciascun ramo studiato e motivane classificazione e limiti."
+    ],
+    "check": "L’allievo distingue dote innata e abilità appresa e conclude il percorso con una classificazione ragionata.",
+    "question": "Modificare l’aspetto fino a somigliare a un’altra persona equivale a cambiare la propria identità originaria?",
+    "answer": "No. L’apparenza muta, ma non dimostra il cambiamento dell’identità o dell’essenza originaria.",
+    "source": "19–20, cap. 4"
+  }
+];
