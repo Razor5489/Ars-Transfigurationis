@@ -1,0 +1,39 @@
+{
+  "incantesimi_inclusi": 12,
+  "incantesimi_esclusi": [
+    {
+      "name": "Auricola maxima",
+      "assignment": "Club"
+    },
+    {
+      "name": "Draconifors",
+      "assignment": "Club"
+    },
+    {
+      "name": "Veraverto",
+      "assignment": "Club"
+    },
+    {
+      "name": "Slugulus eructo",
+      "assignment": "da capire"
+    },
+    {
+      "name": "Ebulbio",
+      "assignment": "Da valutare"
+    },
+    {
+      "name": "Ovis fugitiva",
+      "assignment": "premio coppa"
+    }
+  ],
+  "pagine": 57,
+  "parole_manuscritto": 9145,
+  "regole": [
+    "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
+    "Prima lezione settimanale teorica; seconda pratica",
+    "Nessuna capacità, durata o valore numerico aggiunto alle descrizioni",
+    "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
+    "Anni senza nuove formule dedicati al consolidamento"
+  ],
+  "sha256_html": "8f27fbc9bb460af537680bd23482a41fe8c383cc44c5808cbcbc6dda7e2c93a4"
+}

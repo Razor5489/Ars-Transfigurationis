@@ -1,0 +1,333 @@
+{
+  "materia": "Trasfigurazione",
+  "fonte": "https://docs.google.com/spreadsheets/d/1LVjBSyufq96RX27X95H4eVG2WhtGtV6dqzvlWpEXulo/edit",
+  "data": "2026-12-07",
+  "incantesimi": [
+    {
+      "name": "aguementi",
+      "year": 1,
+      "effect": "Trasfigura l’acqua dalla bacchetta",
+      "source_year": "1",
+      "source_effect": "trasfigura l'acqua dalla bacchetta"
+    },
+    {
+      "name": "Avis",
+      "year": 1,
+      "effect": "Trasfigura dei corvi dalla bacchetta",
+      "source_year": "1",
+      "source_effect": "trasfigura dei corvi dalla bacchetta"
+    },
+    {
+      "name": "Colovaria",
+      "year": 1,
+      "effect": "Cambia colore agli oggetti",
+      "source_year": "1",
+      "source_effect": "Cambia colore a gli oggetti"
+    },
+    {
+      "name": "Evanesco",
+      "year": 2,
+      "effect": "Fa sparire temporaneamente gli oggetti",
+      "source_year": "2",
+      "source_effect": "Fa sparire gli oggetti temporaneamente"
+    },
+    {
+      "name": "Avifors",
+      "year": 3,
+      "effect": "Trasforma le persone in corvo",
+      "source_year": "3",
+      "source_effect": "Trasforma le persone in corvo"
+    },
+    {
+      "name": "Reparifarge",
+      "year": 3,
+      "effect": "Riporta una trasfigurazione al suo stato originario",
+      "source_year": "3",
+      "source_effect": "Riporta una trasfigurazione al suo stato orginale"
+    },
+    {
+      "name": "Engorgio",
+      "year": 4,
+      "effect": "Ingrandisce le persone",
+      "source_year": "4",
+      "source_effect": "Ingrandisce le persone"
+    },
+    {
+      "name": "Reducio",
+      "year": 4,
+      "effect": "Rimpicciolisce le persone",
+      "source_year": "4",
+      "source_effect": "Rimpicciolisce le persone"
+    },
+    {
+      "name": "Glacius",
+      "year": 6,
+      "effect": "Congela le persone",
+      "source_year": "6",
+      "source_effect": "Congela le porsone"
+    },
+    {
+      "name": "Brumalis",
+      "year": 7,
+      "effect": "È un potenziamento di Glacius",
+      "source_year": "7",
+      "source_effect": "Potenziamento glacius"
+    },
+    {
+      "name": "Duro",
+      "year": 7,
+      "effect": "Trasforma il proprio corpo in metallo",
+      "source_year": "7",
+      "source_effect": "trasforma il tuo corpo in mettallo"
+    },
+    {
+      "name": "Speculus vivum",
+      "year": 7,
+      "effect": "Crea una propria copia",
+      "source_year": "7",
+      "source_effect": "Crea una tua copia"
+    }
+  ],
+  "lezioni": [
+    {
+      "year": 1,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "aguementi",
+        "Avis"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "aguementi",
+        "Avis"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Colovaria"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Colovaria"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Evanesco"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Evanesco"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 4,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Avifors"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Avifors"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Reparifarge"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Reparifarge"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Engorgio"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Engorgio"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Reducio"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Reducio"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 2,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 4,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Glacius"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Glacius"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 4,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Brumalis",
+        "Duro"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Brumalis",
+        "Duro"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Speculus vivum"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Speculus vivum"
+      ]
+    }
+  ]
+}
