@@ -10,7 +10,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nPrefazione · Il lettore e la disciplina\n5\nFondamenti della disciplina\n6\nAnno I\n8\nAnno I · Lezione 1 · Teoria\n9\naguementi\n9\nAvis\n10\nAnno I · Lezione 2 · Apprendimento\n12\nAnno I · Lezione 3 · Teoria\n14\nColovaria\n14\nAnno I · Lezione 4 · Apprendimento\n16\nAnno II\n17\nAnno II · Lezione 1 · Teoria\n18\nEvanesco\n18\nAnno II · Lezione 2 · Apprendimento\n20\nAnno II · Lezione 3 · Teoria\n21\nAnno II · Lezione 4 · Consolidamento\n22\nAnno III\n23\nAnno III · Lezione 1 · Teoria\n24\nAvifors\n24\nAnno III · Lezione 2 · Apprendimento\n26\nAnno III · Lezione 3 · Teoria\n27\nReparifarge\n27",
+      "text": "Indice del volume\nPrefazione · Il lettore e la disciplina\n5\nFondamenti della disciplina\n6\nAnno I\n8\nAnno I · Semestre 1 · Teoria\n9\naguementi\n9\nAvis\n10\nAnno I · Semestre 2 · Apprendimento\n12\nAnno I · Semestre 3 · Teoria\n14\nColovaria\n14\nAnno I · Semestre 4 · Apprendimento\n16\nAnno II\n17\nAnno II · Semestre 1 · Teoria\n18\nEvanesco\n18\nAnno II · Semestre 2 · Apprendimento\n20\nAnno II · Semestre 3 · Teoria\n21\nAnno II · Semestre 4 · Consolidamento\n22\nAnno III\n23\nAnno III · Semestre 1 · Teoria\n24\nAvifors\n24\nAnno III · Semestre 2 · Apprendimento\n26\nAnno III · Semestre 3 · Teoria\n27\nReparifarge\n27",
       "runs": [
         [
           66,
@@ -59,7 +59,7 @@
           223,
           13,
           "r",
-          "Anno I · Lezione 1 · Teoria"
+          "Anno I · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -101,7 +101,7 @@
           304,
           13,
           "r",
-          "Anno I · Lezione 2 · Apprendimento"
+          "Anno I · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -115,7 +115,7 @@
           331,
           13,
           "r",
-          "Anno I · Lezione 3 · Teoria"
+          "Anno I · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -143,7 +143,7 @@
           385,
           13,
           "r",
-          "Anno I · Lezione 4 · Apprendimento"
+          "Anno I · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -171,7 +171,7 @@
           439,
           13,
           "r",
-          "Anno II · Lezione 1 · Teoria"
+          "Anno II · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -199,7 +199,7 @@
           493,
           13,
           "r",
-          "Anno II · Lezione 2 · Apprendimento"
+          "Anno II · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -213,7 +213,7 @@
           520,
           13,
           "r",
-          "Anno II · Lezione 3 · Teoria"
+          "Anno II · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -227,7 +227,7 @@
           547,
           13,
           "r",
-          "Anno II · Lezione 4 · Consolidamento"
+          "Anno II · Semestre 4 · Consolidamento"
         ],
         [
           526,
@@ -255,7 +255,7 @@
           601,
           13,
           "r",
-          "Anno III · Lezione 1 · Teoria"
+          "Anno III · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -283,7 +283,7 @@
           655,
           13,
           "r",
-          "Anno III · Lezione 2 · Apprendimento"
+          "Anno III · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -297,7 +297,7 @@
           682,
           13,
           "r",
-          "Anno III · Lezione 3 · Teoria"
+          "Anno III · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -326,14 +326,14 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nAnno III · Lezione 4 · Apprendimento\n29\nAnno IV\n30\nAnno IV · Lezione 1 · Teoria\n31\nEngorgio\n31\nAnno IV · Lezione 2 · Apprendimento\n33\nAnno IV · Lezione 3 · Teoria\n34\nReducio\n34\nAnno IV · Lezione 4 · Apprendimento\n36\nAnno V\n37\nAnno V · Lezione 1 · Teoria\n38\nAnno V · Lezione 2 · Consolidamento\n39\nAnno V · Lezione 3 · Teoria\n40\nAnno V · Lezione 4 · Consolidamento\n41\nAnno VI\n42\nAnno VI · Lezione 1 · Teoria\n43\nGlacius\n43\nAnno VI · Lezione 2 · Apprendimento\n45\nAnno VI · Lezione 3 · Teoria\n46\nAnno VI · Lezione 4 · Consolidamento\n47\nAnno VII\n48\nAnno VII · Lezione 1 · Teoria\n49\nBrumalis\n49",
+      "text": "Indice del volume\nAnno III · Semestre 4 · Apprendimento\n29\nAnno IV\n30\nAnno IV · Semestre 1 · Teoria\n31\nEngorgio\n31\nAnno IV · Semestre 2 · Apprendimento\n33\nAnno IV · Semestre 3 · Teoria\n34\nReducio\n34\nAnno IV · Semestre 4 · Apprendimento\n36\nAnno V\n37\nAnno V · Semestre 1 · Teoria\n38\nAnno V · Semestre 2 · Consolidamento\n39\nAnno V · Semestre 3 · Teoria\n40\nAnno V · Semestre 4 · Consolidamento\n41\nAnno VI\n42\nAnno VI · Semestre 1 · Teoria\n43\nGlacius\n43\nAnno VI · Semestre 2 · Apprendimento\n45\nAnno VI · Semestre 3 · Teoria\n46\nAnno VI · Semestre 4 · Consolidamento\n47\nAnno VII\n48\nAnno VII · Semestre 1 · Teoria\n49\nBrumalis\n49",
       "runs": [
         [
           66,
           142,
           13,
           "r",
-          "Anno III · Lezione 4 · Apprendimento"
+          "Anno III · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -361,7 +361,7 @@
           196,
           13,
           "r",
-          "Anno IV · Lezione 1 · Teoria"
+          "Anno IV · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -389,7 +389,7 @@
           250,
           13,
           "r",
-          "Anno IV · Lezione 2 · Apprendimento"
+          "Anno IV · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -403,7 +403,7 @@
           277,
           13,
           "r",
-          "Anno IV · Lezione 3 · Teoria"
+          "Anno IV · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -431,7 +431,7 @@
           331,
           13,
           "r",
-          "Anno IV · Lezione 4 · Apprendimento"
+          "Anno IV · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -459,7 +459,7 @@
           385,
           13,
           "r",
-          "Anno V · Lezione 1 · Teoria"
+          "Anno V · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -473,7 +473,7 @@
           412,
           13,
           "r",
-          "Anno V · Lezione 2 · Consolidamento"
+          "Anno V · Semestre 2 · Consolidamento"
         ],
         [
           526,
@@ -487,7 +487,7 @@
           439,
           13,
           "r",
-          "Anno V · Lezione 3 · Teoria"
+          "Anno V · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -501,7 +501,7 @@
           466,
           13,
           "r",
-          "Anno V · Lezione 4 · Consolidamento"
+          "Anno V · Semestre 4 · Consolidamento"
         ],
         [
           526,
@@ -529,7 +529,7 @@
           520,
           13,
           "r",
-          "Anno VI · Lezione 1 · Teoria"
+          "Anno VI · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -557,7 +557,7 @@
           574,
           13,
           "r",
-          "Anno VI · Lezione 2 · Apprendimento"
+          "Anno VI · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -571,7 +571,7 @@
           601,
           13,
           "r",
-          "Anno VI · Lezione 3 · Teoria"
+          "Anno VI · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -585,7 +585,7 @@
           628,
           13,
           "r",
-          "Anno VI · Lezione 4 · Consolidamento"
+          "Anno VI · Semestre 4 · Consolidamento"
         ],
         [
           526,
@@ -613,7 +613,7 @@
           682,
           13,
           "r",
-          "Anno VII · Lezione 1 · Teoria"
+          "Anno VII · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -642,7 +642,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nDuro\n50\nAnno VII · Lezione 2 · Apprendimento\n52\nAnno VII · Lezione 3 · Teoria\n54\nSpeculus vivum\n54\nAnno VII · Lezione 4 · Apprendimento\n56\nConclusione · La conoscenza che resta\n57",
+      "text": "Indice del volume\nDuro\n50\nAnno VII · Semestre 2 · Apprendimento\n52\nAnno VII · Semestre 3 · Teoria\n54\nSpeculus vivum\n54\nAnno VII · Semestre 4 · Apprendimento\n56\nConclusione · La conoscenza che resta\n57",
       "runs": [
         [
           66,
@@ -663,7 +663,7 @@
           169,
           13,
           "r",
-          "Anno VII · Lezione 2 · Apprendimento"
+          "Anno VII · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -677,7 +677,7 @@
           196,
           13,
           "r",
-          "Anno VII · Lezione 3 · Teoria"
+          "Anno VII · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -705,7 +705,7 @@
           250,
           13,
           "r",
-          "Anno VII · Lezione 4 · Apprendimento"
+          "Anno VII · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -1294,7 +1294,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 1 · Teoria"
+          "Anno I · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -1451,7 +1451,7 @@
           "generale di ogni fenomeno acquatico."
         ]
       ],
-      "text": "Anno I · Lezione 1 · Teoria\nManifestazione e attributo\nIl primo anno studia Aguementi, Avis e Colovaria. Acqua dalla bacchetta,\ncorvi dalla bacchetta e cambiamento di colore degli oggetti sono descrizioni\nche richiedono attenzione a elementi differenti. Nei primi due casi si segue una\nmanifestazione in rapporto alla bacchetta; nel terzo si mantiene il riferimento a\nun oggetto e a una sua qualità. La prima settimana affronta acqua e corvi; la\nseconda approfondisce il colore. Questa distribuzione permette di introdurre il\nmetodo dell'osservazione senza fingere che un'unica immagine del\ncambiamento spieghi già l'intera disciplina.\naguementi\nL’effetto studiato\nTrasfigura l’acqua dalla bacchetta.\nL'acqua e il punto di manifestazione\nAguementi trasfigura l'acqua dalla bacchetta. Lo studio parte dall'elemento\nriconoscibile della descrizione: l'acqua si manifesta in relazione alla bacchetta\ndell'esecutore. Questa indicazione permette di distinguere l'osservazione della\ncomparsa dal comportamento successivo dell'acqua nell'ambiente. Un\nrecipiente che si riempie, una superficie che si bagna e un flusso osservato sono\naspetti della medesima dimostrazione, ma non sono parole equivalenti. Lo\nstudente deve imparare a raccontare il passaggio dall'origine dell'effetto alla\nsua presenza nello spazio, senza trasformare la formula in una spiegazione\ngenerale di ogni fenomeno acquatico.",
+      "text": "Anno I · Semestre 1 · Teoria\nManifestazione e attributo\nIl primo anno studia Aguementi, Avis e Colovaria. Acqua dalla bacchetta,\ncorvi dalla bacchetta e cambiamento di colore degli oggetti sono descrizioni\nche richiedono attenzione a elementi differenti. Nei primi due casi si segue una\nmanifestazione in rapporto alla bacchetta; nel terzo si mantiene il riferimento a\nun oggetto e a una sua qualità. La prima settimana affronta acqua e corvi; la\nseconda approfondisce il colore. Questa distribuzione permette di introdurre il\nmetodo dell'osservazione senza fingere che un'unica immagine del\ncambiamento spieghi già l'intera disciplina.\naguementi\nL’effetto studiato\nTrasfigura l’acqua dalla bacchetta.\nL'acqua e il punto di manifestazione\nAguementi trasfigura l'acqua dalla bacchetta. Lo studio parte dall'elemento\nriconoscibile della descrizione: l'acqua si manifesta in relazione alla bacchetta\ndell'esecutore. Questa indicazione permette di distinguere l'osservazione della\ncomparsa dal comportamento successivo dell'acqua nell'ambiente. Un\nrecipiente che si riempie, una superficie che si bagna e un flusso osservato sono\naspetti della medesima dimostrazione, ma non sono parole equivalenti. Lo\nstudente deve imparare a raccontare il passaggio dall'origine dell'effetto alla\nsua presenza nello spazio, senza trasformare la formula in una spiegazione\ngenerale di ogni fenomeno acquatico.",
       "folio": "9"
     },
     {
@@ -1821,7 +1821,7 @@
       "folio": "11"
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -1829,7 +1829,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 2 · Apprendimento"
+          "Anno I · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -2014,11 +2014,11 @@
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ]
       ],
-      "text": "Anno I · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di aguementi, Avis. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di aguementi\nSegui l’acqua in rapporto alla bacchetta e alla zona dimostrativa scelta.\nDistingui la comparsa dal percorso osservato e dalla condizione finale del\nrecipiente. Non attribuire qualità all’acqua soltanto sulla base del suo aspetto.\nLa prova di Avis\nDescrivi la comparsa dei corvi dalla bacchetta e distinguila dai comportamenti\nche riesci a seguire successivamente. Confronta le testimonianze dei compagni\nsenza ricavarne un numero fisso o capacità di comando non definite.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
+      "text": "Anno I · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di aguementi, Avis. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di aguementi\nSegui l’acqua in rapporto alla bacchetta e alla zona dimostrativa scelta.\nDistingui la comparsa dal percorso osservato e dalla condizione finale del\nrecipiente. Non attribuire qualità all’acqua soltanto sulla base del suo aspetto.\nLa prova di Avis\nDescrivi la comparsa dei corvi dalla bacchetta e distinguila dai comportamenti\nche riesci a seguire successivamente. Confronta le testimonianze dei compagni\nsenza ricavarne un numero fisso o capacità di comando non definite.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
       "folio": "12"
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -2048,7 +2048,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 3 · Teoria"
+          "Anno I · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -2226,7 +2226,7 @@
           "variazione dell'illuminazione, infatti, può modificare la percezione senza"
         ]
       ],
-      "text": "Anno I · Lezione 3 · Teoria\nIl primo quaderno di Trasfigurazione\nLe relazioni del primo anno devono essere semplici e complete. Il docente farà\nindicare che cosa debba essere osservato prima della prova e quale risultato sia\nprevisto. Gli allievi confronteranno poi le proprie descrizioni, distinguendo gli\nelementi effettivamente visti dalle aspettative. Non verranno attribuiti all'acqua\nqualità particolari, ai corvi comportamenti universali o al colore variazioni di\nmateriale non definite. La precisione iniziale non limita l'apprendimento: gli\nfornisce un fondamento che potrà essere approfondito negli anni successivi.\nColovaria\nL’effetto studiato\nCambia colore agli oggetti.\nIl colore e l'identità dell'oggetto\nColovaria cambia colore agli oggetti. La teoria affronta una proprietà\nriconoscibile senza confonderla con l'identità complessiva del bersaglio. Un\noggetto che appare di un altro colore non deve essere descritto, per questo solo\nfatto, come un oggetto di un altro materiale o di un'altra funzione. Il\ncambiamento studiato è specifico. L'allievo impara così a distinguere una\nqualità osservata dall'insieme delle caratteristiche che attribuisce abitualmente\nalle cose. Questa distinzione è uno dei fondamenti della Trasfigurazione: il\nlinguaggio deve indicare esattamente quale aspetto viene modificato.\nPreparare un confronto leggibile\nPer osservare un cambiamento di colore è utile conservare un riferimento alla\ncondizione iniziale. Il docente può far descrivere l'oggetto prima della prova e\nchiedere che la valutazione avvenga in condizioni di luce confrontabili. Una\nvariazione dell'illuminazione, infatti, può modificare la percezione senza",
+      "text": "Anno I · Semestre 3 · Teoria\nIl primo quaderno di Trasfigurazione\nLe relazioni del primo anno devono essere semplici e complete. Il docente farà\nindicare che cosa debba essere osservato prima della prova e quale risultato sia\nprevisto. Gli allievi confronteranno poi le proprie descrizioni, distinguendo gli\nelementi effettivamente visti dalle aspettative. Non verranno attribuiti all'acqua\nqualità particolari, ai corvi comportamenti universali o al colore variazioni di\nmateriale non definite. La precisione iniziale non limita l'apprendimento: gli\nfornisce un fondamento che potrà essere approfondito negli anni successivi.\nColovaria\nL’effetto studiato\nCambia colore agli oggetti.\nIl colore e l'identità dell'oggetto\nColovaria cambia colore agli oggetti. La teoria affronta una proprietà\nriconoscibile senza confonderla con l'identità complessiva del bersaglio. Un\noggetto che appare di un altro colore non deve essere descritto, per questo solo\nfatto, come un oggetto di un altro materiale o di un'altra funzione. Il\ncambiamento studiato è specifico. L'allievo impara così a distinguere una\nqualità osservata dall'insieme delle caratteristiche che attribuisce abitualmente\nalle cose. Questa distinzione è uno dei fondamenti della Trasfigurazione: il\nlinguaggio deve indicare esattamente quale aspetto viene modificato.\nPreparare un confronto leggibile\nPer osservare un cambiamento di colore è utile conservare un riferimento alla\ncondizione iniziale. Il docente può far descrivere l'oggetto prima della prova e\nchiedere che la valutazione avvenga in condizioni di luce confrontabili. Una\nvariazione dell'illuminazione, infatti, può modificare la percezione senza",
       "folio": "14"
     },
     {
@@ -2343,7 +2343,7 @@
       "folio": "15"
     },
     {
-      "title": "Anno I · Lezione 4 · Apprendimento",
+      "title": "Anno I · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -2351,7 +2351,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 4 · Apprendimento"
+          "Anno I · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -2522,7 +2522,7 @@
           "presente."
         ]
       ],
-      "text": "Anno I · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Colovaria. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Colovaria\nConserva un riferimento al colore iniziale dell’oggetto e confrontalo con quello\nriconosciuto dopo la prova in condizioni leggibili. Spiega perché un\ncambiamento cromatico non dimostri da solo una variazione del materiale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno I · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Colovaria. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Colovaria\nConserva un riferimento al colore iniziale dell’oggetto e confrontalo con quello\nriconosciuto dopo la prova in condizioni leggibili. Spiega perché un\ncambiamento cromatico non dimostri da solo una variazione del materiale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "16"
     },
     {
@@ -2544,7 +2544,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 1 · Teoria"
+          "Anno II · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -2701,7 +2701,7 @@
           "inventarne la misura."
         ]
       ],
-      "text": "Anno II · Lezione 1 · Teoria\nLa presenza e la sparizione\nEvanesco è l'unica nuova formula del secondo anno. La sparizione temporanea\ndegli oggetti introduce un problema teorico che richiede tempo: come\ndescrivere l'assenza conservando il riferimento all'oggetto iniziale? La prima\nsettimana affronta la formula; la seconda consolida il confronto con le\nmanifestazioni e le variazioni già studiate. Non si ripete l'acquisizione di\nEvanesco come se fosse un incantesimo diverso. Si approfondisce il linguaggio\nnecessario a distinguere temporaneità, distruzione presunta e semplice mancata\nosservazione.\nEvanesco\nL’effetto studiato\nFa sparire temporaneamente gli oggetti.\nLa sparizione temporanea\nEvanesco fa sparire temporaneamente gli oggetti. Il carattere temporaneo\nappartiene alla descrizione e distingue l'effetto da un'affermazione di\ndistruzione definitiva. Allo stesso tempo, il fatto che l'oggetto non sia più\nvisibile non permette di spiegare dove si trovi, attraverso quale meccanismo sia\nsottratto all'osservazione o in quale momento preciso debba ricomparire. Il\nsecondo anno introduce quindi una distinzione essenziale: conoscere il risultato\ndi una formula non significa possedere una spiegazione completa di ogni sua\ncondizione. La teoria deve conservare il significato della temporaneità senza\ninventarne la misura.",
+      "text": "Anno II · Semestre 1 · Teoria\nLa presenza e la sparizione\nEvanesco è l'unica nuova formula del secondo anno. La sparizione temporanea\ndegli oggetti introduce un problema teorico che richiede tempo: come\ndescrivere l'assenza conservando il riferimento all'oggetto iniziale? La prima\nsettimana affronta la formula; la seconda consolida il confronto con le\nmanifestazioni e le variazioni già studiate. Non si ripete l'acquisizione di\nEvanesco come se fosse un incantesimo diverso. Si approfondisce il linguaggio\nnecessario a distinguere temporaneità, distruzione presunta e semplice mancata\nosservazione.\nEvanesco\nL’effetto studiato\nFa sparire temporaneamente gli oggetti.\nLa sparizione temporanea\nEvanesco fa sparire temporaneamente gli oggetti. Il carattere temporaneo\nappartiene alla descrizione e distingue l'effetto da un'affermazione di\ndistruzione definitiva. Allo stesso tempo, il fatto che l'oggetto non sia più\nvisibile non permette di spiegare dove si trovi, attraverso quale meccanismo sia\nsottratto all'osservazione o in quale momento preciso debba ricomparire. Il\nsecondo anno introduce quindi una distinzione essenziale: conoscere il risultato\ndi una formula non significa possedere una spiegazione completa di ogni sua\ncondizione. La teoria deve conservare il significato della temporaneità senza\ninventarne la misura.",
       "folio": "18"
     },
     {
@@ -2846,7 +2846,7 @@
       "folio": "19"
     },
     {
-      "title": "Anno II · Lezione 2 · Apprendimento",
+      "title": "Anno II · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -2854,7 +2854,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 2 · Apprendimento"
+          "Anno II · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -3032,11 +3032,11 @@
           "presente."
         ]
       ],
-      "text": "Anno II · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Evanesco. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Evanesco\nIdentifica l’oggetto prima della sparizione e riferisci l’ordine dei momenti\nosservati. Distingui la temporaneità dichiarata da una durata universale e la\nmancata presenza visibile da una pretesa spiegazione di dove si trovi il\nbersaglio.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno II · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Evanesco. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Evanesco\nIdentifica l’oggetto prima della sparizione e riferisci l’ordine dei momenti\nosservati. Distingui la temporaneità dichiarata da una durata universale e la\nmancata presenza visibile da una pretesa spiegazione di dove si trovi il\nbersaglio.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "20"
     },
     {
-      "title": "Anno II · Lezione 3 · Teoria",
+      "title": "Anno II · Semestre 3 · Teoria",
       "kind": "theory",
       "runs": [
         [
@@ -3044,7 +3044,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 3 · Teoria"
+          "Anno II · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -3173,11 +3173,11 @@
           "in parte."
         ]
       ],
-      "text": "Anno II · Lezione 3 · Teoria\nLa continuità del racconto\nIl docente farà ricostruire l'ordine degli eventi e chiederà quali momenti siano\nstati seguiti direttamente. La teoria non indica dove si trovi l'oggetto durante la\nsparizione né una durata fissa: insegna a conservare la descrizione senza\ncolmare queste informazioni. Nella pratica di consolidamento gli allievi\nlavoreranno su relazioni distinte e confronti argomentati con il primo anno. Il\ntraguardo è un racconto capace di mantenere l'identità del bersaglio anche\nquando la sua presenza non sia più immediatamente osservabile.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
+      "text": "Anno II · Semestre 3 · Teoria\nLa continuità del racconto\nIl docente farà ricostruire l'ordine degli eventi e chiederà quali momenti siano\nstati seguiti direttamente. La teoria non indica dove si trovi l'oggetto durante la\nsparizione né una durata fissa: insegna a conservare la descrizione senza\ncolmare queste informazioni. Nella pratica di consolidamento gli allievi\nlavoreranno su relazioni distinte e confronti argomentati con il primo anno. Il\ntraguardo è un racconto capace di mantenere l'identità del bersaglio anche\nquando la sua presenza non sia più immediatamente osservabile.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
       "folio": "21"
     },
     {
-      "title": "Anno II · Lezione 4 · Consolidamento",
+      "title": "Anno II · Semestre 4 · Consolidamento",
       "kind": "theory",
       "runs": [
         [
@@ -3185,7 +3185,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 4 · Consolidamento"
+          "Anno II · Semestre 4 · Consolidamento"
         ],
         [
           66,
@@ -3321,7 +3321,7 @@
           "ancora una precisazione."
         ]
       ],
-      "text": "Anno II · Lezione 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco. Lo\nscopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e\nla lettura del risultato. Gli allievi motivano prima la formula pertinente alla\nsituazione proposta. Se le informazioni non bastano per scegliere, indicano la\ndomanda necessaria invece di tentare un’esecuzione arbitraria. Il\nconsolidamento conserva gli anni di acquisizione delle formule e approfondisce\nil modo in cui esse vengono comprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
+      "text": "Anno II · Semestre 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco. Lo\nscopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e\nla lettura del risultato. Gli allievi motivano prima la formula pertinente alla\nsituazione proposta. Se le informazioni non bastano per scegliere, indicano la\ndomanda necessaria invece di tentare un’esecuzione arbitraria. Il\nconsolidamento conserva gli anni di acquisizione delle formule e approfondisce\nil modo in cui esse vengono comprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
       "folio": "22"
     },
     {
@@ -3344,7 +3344,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 1 · Teoria"
+          "Anno III · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -3522,7 +3522,7 @@
           "caratteristiche sulla base di analogie. Il docente guiderà l'osservazione della"
         ]
       ],
-      "text": "Anno III · Lezione 1 · Teoria\nLa forma della persona e il ritorno\nIl terzo anno introduce Avifors e Reparifarge. La prima settimana riguarda la\ntrasformazione della persona in corvo; la seconda il ritorno di una\ntrasfigurazione allo stato originario. La vicinanza didattica delle due formule\nnon viene trasformata in una promessa di applicazione universale dell'una\nall'altra: le condizioni della pratica saranno definite dal docente. Il nucleo\nteorico dell'anno è la continuità del soggetto attraverso la descrizione del\ncambiamento e il valore del riferimento quando si parla di ritorno.\nAvifors\nL’effetto studiato\nTrasforma le persone in corvo.\nLa persona trasformata in corvo\nAvifors trasforma le persone in corvo. Il bersaglio iniziale è dunque una\npersona e il risultato descritto riguarda la sua forma. Questo rapporto rende\nl'incantesimo concettualmente diverso da Avis, anche quando l'osservatore\nfinale riconosce in entrambi i casi un corvo. La teoria del terzo anno insegna a\nricostruire il passaggio, non soltanto a nominare il risultato. Non si deve parlare\ndi un animale comparso accanto al soggetto se la trasformazione descritta\nriguarda il soggetto stesso. La precisione nel raccontare l'origine dell'effetto è\nparte della comprensione della formula.\nIdentità e descrizione della forma\nLa trasformazione di una persona pone domande che il solo aspetto esteriore\nnon risolve. La descrizione disponibile non definisce sensazioni, facoltà\nmentali o comportamenti della persona trasformata. Il libro non attribuisce tali\ncaratteristiche sulla base di analogie. Il docente guiderà l'osservazione della",
+      "text": "Anno III · Semestre 1 · Teoria\nLa forma della persona e il ritorno\nIl terzo anno introduce Avifors e Reparifarge. La prima settimana riguarda la\ntrasformazione della persona in corvo; la seconda il ritorno di una\ntrasfigurazione allo stato originario. La vicinanza didattica delle due formule\nnon viene trasformata in una promessa di applicazione universale dell'una\nall'altra: le condizioni della pratica saranno definite dal docente. Il nucleo\nteorico dell'anno è la continuità del soggetto attraverso la descrizione del\ncambiamento e il valore del riferimento quando si parla di ritorno.\nAvifors\nL’effetto studiato\nTrasforma le persone in corvo.\nLa persona trasformata in corvo\nAvifors trasforma le persone in corvo. Il bersaglio iniziale è dunque una\npersona e il risultato descritto riguarda la sua forma. Questo rapporto rende\nl'incantesimo concettualmente diverso da Avis, anche quando l'osservatore\nfinale riconosce in entrambi i casi un corvo. La teoria del terzo anno insegna a\nricostruire il passaggio, non soltanto a nominare il risultato. Non si deve parlare\ndi un animale comparso accanto al soggetto se la trasformazione descritta\nriguarda il soggetto stesso. La precisione nel raccontare l'origine dell'effetto è\nparte della comprensione della formula.\nIdentità e descrizione della forma\nLa trasformazione di una persona pone domande che il solo aspetto esteriore\nnon risolve. La descrizione disponibile non definisce sensazioni, facoltà\nmentali o comportamenti della persona trasformata. Il libro non attribuisce tali\ncaratteristiche sulla base di analogie. Il docente guiderà l'osservazione della",
       "folio": "24"
     },
     {
@@ -3632,7 +3632,7 @@
       "folio": "25"
     },
     {
-      "title": "Anno III · Lezione 2 · Apprendimento",
+      "title": "Anno III · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -3640,7 +3640,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 2 · Apprendimento"
+          "Anno III · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -3811,7 +3811,7 @@
           "presente."
         ]
       ],
-      "text": "Anno III · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Avifors. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Avifors\nMantieni nella relazione il riferimento alla persona iniziale, seguendo la\ntrasformazione in corvo predisposta dal docente. Spiega la differenza rispetto\nad Avis e non attribuire al soggetto sensazioni o facoltà non precisate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno III · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Avifors. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Avifors\nMantieni nella relazione il riferimento alla persona iniziale, seguendo la\ntrasformazione in corvo predisposta dal docente. Spiega la differenza rispetto\nad Avis e non attribuire al soggetto sensazioni o facoltà non precisate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "26"
     },
     {
@@ -3823,7 +3823,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 3 · Teoria"
+          "Anno III · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -3980,7 +3980,7 @@
           "bersaglio."
         ]
       ],
-      "text": "Anno III · Lezione 3 · Teoria\nIl confronto che conserva le differenze\nAvifors sarà confrontato anche con Avis, mantenendo distinti il bersaglio\niniziale e il risultato. Reparifarge richiederà invece di riconoscere che cosa si\nintenda per stato originario. Gli allievi prepareranno descrizioni prima e dopo\nle prove, indicando quali caratteristiche siano state osservate. La relazione non\nattribuirà al soggetto facoltà mentali o sensazioni non precisate e non chiamerà\nriuscito un ritorno soltanto perché il risultato appare plausibile. Queste\ndistinzioni rendono il terzo anno un passaggio fondamentale verso lo studio\ndelle trasformazioni personali.\nReparifarge\nL’effetto studiato\nRiporta una trasfigurazione al suo stato originario.\nIl riferimento allo stato originario\nReparifarge riporta una trasfigurazione al suo stato originario. La definizione\nrichiede un riferimento temporale: per comprendere il ritorno bisogna sapere\nquale stato precedesse il cambiamento. La formula non viene presentata come\nuna riparazione generica di qualunque oggetto danneggiato. Il suo campo di\nstudio è la trasfigurazione e il rapporto fra la forma osservata e quella iniziale.\nL'allievo deve imparare a descrivere questo rapporto senza presumere che\nqualunque condizione desiderata possa essere chiamata 'originaria'. Il desiderio\ndell'esecutore non costituisce da solo una testimonianza del passato del\nbersaglio.",
+      "text": "Anno III · Semestre 3 · Teoria\nIl confronto che conserva le differenze\nAvifors sarà confrontato anche con Avis, mantenendo distinti il bersaglio\niniziale e il risultato. Reparifarge richiederà invece di riconoscere che cosa si\nintenda per stato originario. Gli allievi prepareranno descrizioni prima e dopo\nle prove, indicando quali caratteristiche siano state osservate. La relazione non\nattribuirà al soggetto facoltà mentali o sensazioni non precisate e non chiamerà\nriuscito un ritorno soltanto perché il risultato appare plausibile. Queste\ndistinzioni rendono il terzo anno un passaggio fondamentale verso lo studio\ndelle trasformazioni personali.\nReparifarge\nL’effetto studiato\nRiporta una trasfigurazione al suo stato originario.\nIl riferimento allo stato originario\nReparifarge riporta una trasfigurazione al suo stato originario. La definizione\nrichiede un riferimento temporale: per comprendere il ritorno bisogna sapere\nquale stato precedesse il cambiamento. La formula non viene presentata come\nuna riparazione generica di qualunque oggetto danneggiato. Il suo campo di\nstudio è la trasfigurazione e il rapporto fra la forma osservata e quella iniziale.\nL'allievo deve imparare a descrivere questo rapporto senza presumere che\nqualunque condizione desiderata possa essere chiamata 'originaria'. Il desiderio\ndell'esecutore non costituisce da solo una testimonianza del passato del\nbersaglio.",
       "folio": "27"
     },
     {
@@ -4125,7 +4125,7 @@
       "folio": "28"
     },
     {
-      "title": "Anno III · Lezione 4 · Apprendimento",
+      "title": "Anno III · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -4133,7 +4133,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 4 · Apprendimento"
+          "Anno III · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -4304,7 +4304,7 @@
           "presente."
         ]
       ],
-      "text": "Anno III · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Reparifarge. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Reparifarge\nIndica il riferimento che permette di parlare di stato originario. Confronta i\nmomenti della trasfigurazione e del ritorno e spiega perché una forma finale\nplausibile, priva di quel riferimento, non basti a documentare l’intera prova.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno III · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Reparifarge. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Reparifarge\nIndica il riferimento che permette di parlare di stato originario. Confronta i\nmomenti della trasfigurazione e del ritorno e spiega perché una forma finale\nplausibile, priva di quel riferimento, non basti a documentare l’intera prova.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "29"
     },
     {
@@ -4327,7 +4327,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 1 · Teoria"
+          "Anno IV · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -4505,7 +4505,7 @@
           "definiscono la misura della crescita né presumono effetti sugli abiti o sugli"
         ]
       ],
-      "text": "Anno IV · Lezione 1 · Teoria\nLe dimensioni della persona\nEngorgio e Reducio sono assegnati al quarto anno. La prima settimana affronta\nl'ingrandimento delle persone; la seconda il loro rimpicciolimento. Il confronto\nfra le due direzioni di variazione non dimostra automaticamente una simmetria\nperfetta. La teoria richiede di conservare il riferimento al soggetto e di\ndistinguere le dimensioni dalle altre qualità. Gli allievi non dedurranno forza,\nresistenza, mobilità o condizioni degli oggetti indossati senza un insegnamento\nche le precisi.\nEngorgio\nL’effetto studiato\nIngrandisce le persone.\nLa variazione delle dimensioni\nEngorgio ingrandisce le persone. L'effetto viene studiato come cambiamento di\ndimensioni del soggetto, senza ricavarne automaticamente aumento di forza,\nresistenza o altre qualità non descritte. La teoria del quarto anno richiede di\ndistinguere ciò che si vede da ciò che si immagina a partire dalla grandezza.\nUna persona più grande viene riconosciuta attraverso un confronto con la\ncondizione iniziale; tale confronto non spiega, da solo, ogni altra sua\ncaratteristica. Il docente aiuterà a formulare la descrizione in modo che\nl'ingrandimento resti il centro dell'osservazione.\nIl corpo nello spazio\nUna variazione di dimensioni modifica il rapporto visibile fra il soggetto e\nl'ambiente. Spazio disponibile, vicinanza dei compagni e presenza di oggetti\ndevono essere considerati prima della dimostrazione. Queste attenzioni non\ndefiniscono la misura della crescita né presumono effetti sugli abiti o sugli",
+      "text": "Anno IV · Semestre 1 · Teoria\nLe dimensioni della persona\nEngorgio e Reducio sono assegnati al quarto anno. La prima settimana affronta\nl'ingrandimento delle persone; la seconda il loro rimpicciolimento. Il confronto\nfra le due direzioni di variazione non dimostra automaticamente una simmetria\nperfetta. La teoria richiede di conservare il riferimento al soggetto e di\ndistinguere le dimensioni dalle altre qualità. Gli allievi non dedurranno forza,\nresistenza, mobilità o condizioni degli oggetti indossati senza un insegnamento\nche le precisi.\nEngorgio\nL’effetto studiato\nIngrandisce le persone.\nLa variazione delle dimensioni\nEngorgio ingrandisce le persone. L'effetto viene studiato come cambiamento di\ndimensioni del soggetto, senza ricavarne automaticamente aumento di forza,\nresistenza o altre qualità non descritte. La teoria del quarto anno richiede di\ndistinguere ciò che si vede da ciò che si immagina a partire dalla grandezza.\nUna persona più grande viene riconosciuta attraverso un confronto con la\ncondizione iniziale; tale confronto non spiega, da solo, ogni altra sua\ncaratteristica. Il docente aiuterà a formulare la descrizione in modo che\nl'ingrandimento resti il centro dell'osservazione.\nIl corpo nello spazio\nUna variazione di dimensioni modifica il rapporto visibile fra il soggetto e\nl'ambiente. Spazio disponibile, vicinanza dei compagni e presenza di oggetti\ndevono essere considerati prima della dimostrazione. Queste attenzioni non\ndefiniscono la misura della crescita né presumono effetti sugli abiti o sugli",
       "folio": "31"
     },
     {
@@ -4615,7 +4615,7 @@
       "folio": "32"
     },
     {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
+      "title": "Anno IV · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -4623,7 +4623,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 2 · Apprendimento"
+          "Anno IV · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -4794,7 +4794,7 @@
           "presente."
         ]
       ],
-      "text": "Anno IV · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Engorgio. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Engorgio\nDescrivi la persona prima e dopo l’ingrandimento osservato. Mantieni distinta\nla variazione di dimensioni dalle altre qualità e riferisci le condizioni\ndell’ambiente senza dedurre facoltà ulteriori dalla sola grandezza.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno IV · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Engorgio. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Engorgio\nDescrivi la persona prima e dopo l’ingrandimento osservato. Mantieni distinta\nla variazione di dimensioni dalle altre qualità e riferisci le condizioni\ndell’ambiente senza dedurre facoltà ulteriori dalla sola grandezza.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "33"
     },
     {
@@ -4806,7 +4806,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 3 · Teoria"
+          "Anno IV · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -4984,7 +4984,7 @@
           "importante che l'area resti leggibile e che i compagni non si accalchino intorno"
         ]
       ],
-      "text": "Anno IV · Lezione 3 · Teoria\nIl soggetto e l'ambiente\nIl docente preparerà dimostrazioni nelle quali il rapporto fra la persona e lo\nspazio possa essere seguito con chiarezza. La presenza dei compagni e degli\noggetti resta parte delle condizioni della prova. Le relazioni confronteranno ciò\nche era stato descritto all'inizio con ciò che viene riconosciuto dopo. L'anno\napprofondisce così un criterio generale: un cambiamento visibile non deve\nessere usato come scorciatoia per spiegare proprietà che non sono state\nosservate. L'apprendimento pratico riprende questo criterio e lo applica alle due\nformule in lezioni distinte.\nReducio\nL’effetto studiato\nRimpicciolisce le persone.\nIl significato della riduzione\nReducio rimpicciolisce le persone. Come per ogni variazione di dimensioni, il\nrisultato deve essere compreso attraverso un confronto con la condizione\niniziale del soggetto. Il termine non autorizza a dedurre automaticamente\nfragilità, diminuzione di capacità o altre proprietà non indicate. La teoria\napprofondisce proprio questo punto: un cambiamento riconoscibile può indurre\nlo spettatore a formulare molte ipotesi, ma soltanto alcune appartengono\nall'effetto descritto. Il docente insegna a conservare la distinzione fra osservare\nuna persona più piccola e pretendere di conoscerne ogni condizione.\nOsservare da una posizione adatta\nUna variazione delle dimensioni può modificare il modo in cui il soggetto\nviene seguito dagli osservatori. Nella preparazione dell'esercizio è quindi\nimportante che l'area resti leggibile e che i compagni non si accalchino intorno",
+      "text": "Anno IV · Semestre 3 · Teoria\nIl soggetto e l'ambiente\nIl docente preparerà dimostrazioni nelle quali il rapporto fra la persona e lo\nspazio possa essere seguito con chiarezza. La presenza dei compagni e degli\noggetti resta parte delle condizioni della prova. Le relazioni confronteranno ciò\nche era stato descritto all'inizio con ciò che viene riconosciuto dopo. L'anno\napprofondisce così un criterio generale: un cambiamento visibile non deve\nessere usato come scorciatoia per spiegare proprietà che non sono state\nosservate. L'apprendimento pratico riprende questo criterio e lo applica alle due\nformule in lezioni distinte.\nReducio\nL’effetto studiato\nRimpicciolisce le persone.\nIl significato della riduzione\nReducio rimpicciolisce le persone. Come per ogni variazione di dimensioni, il\nrisultato deve essere compreso attraverso un confronto con la condizione\niniziale del soggetto. Il termine non autorizza a dedurre automaticamente\nfragilità, diminuzione di capacità o altre proprietà non indicate. La teoria\napprofondisce proprio questo punto: un cambiamento riconoscibile può indurre\nlo spettatore a formulare molte ipotesi, ma soltanto alcune appartengono\nall'effetto descritto. Il docente insegna a conservare la distinzione fra osservare\nuna persona più piccola e pretendere di conoscerne ogni condizione.\nOsservare da una posizione adatta\nUna variazione delle dimensioni può modificare il modo in cui il soggetto\nviene seguito dagli osservatori. Nella preparazione dell'esercizio è quindi\nimportante che l'area resti leggibile e che i compagni non si accalchino intorno",
       "folio": "34"
     },
     {
@@ -5101,7 +5101,7 @@
       "folio": "35"
     },
     {
-      "title": "Anno IV · Lezione 4 · Apprendimento",
+      "title": "Anno IV · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -5109,7 +5109,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 4 · Apprendimento"
+          "Anno IV · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -5280,7 +5280,7 @@
           "presente."
         ]
       ],
-      "text": "Anno IV · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Reducio. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Reducio\nConserva il riferimento al soggetto prima del rimpicciolimento e descrivi il\ncambiamento osservato. Confronta la direzione della variazione con Engorgio\nsenza considerare dimostrata un’inversione esatta di ogni condizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno IV · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Reducio. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Reducio\nConserva il riferimento al soggetto prima del rimpicciolimento e descrivi il\ncambiamento osservato. Confronta la direzione della variazione con Engorgio\nsenza considerare dimostrata un’inversione esatta di ogni condizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "36"
     },
     {
@@ -5292,7 +5292,7 @@
       "folio": "37"
     },
     {
-      "title": "Anno V · Lezione 1 · Teoria",
+      "title": "Anno V · Semestre 1 · Teoria",
       "kind": "theory",
       "runs": [
         [
@@ -5300,7 +5300,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 1 · Teoria"
+          "Anno V · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -5429,11 +5429,11 @@
           "in parte."
         ]
       ],
-      "text": "Anno V · Lezione 1 · Teoria\nLa teoria della continuità\nIl quinto anno non introduce nuove formule. La prima settimana riprende\nmanifestazione, qualità e dimensioni; la seconda affronta la descrizione della\ntrasformazione personale e del ritorno. Il programma conserva gli anni di\nacquisizione precedenti. L'approfondimento riguarda la capacità di costruire\nconfronti estesi, di riconoscere errori nelle relazioni e di preparare\ndimostrazioni leggibili. La complessità del ragionamento cresce anche quando\nil repertorio resta invariato.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
+      "text": "Anno V · Semestre 1 · Teoria\nLa teoria della continuità\nIl quinto anno non introduce nuove formule. La prima settimana riprende\nmanifestazione, qualità e dimensioni; la seconda affronta la descrizione della\ntrasformazione personale e del ritorno. Il programma conserva gli anni di\nacquisizione precedenti. L'approfondimento riguarda la capacità di costruire\nconfronti estesi, di riconoscere errori nelle relazioni e di preparare\ndimostrazioni leggibili. La complessità del ragionamento cresce anche quando\nil repertorio resta invariato.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
       "folio": "38"
     },
     {
-      "title": "Anno V · Lezione 2 · Consolidamento",
+      "title": "Anno V · Semestre 2 · Consolidamento",
       "kind": "theory",
       "runs": [
         [
@@ -5441,7 +5441,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 2 · Consolidamento"
+          "Anno V · Semestre 2 · Consolidamento"
         ],
         [
           66,
@@ -5584,11 +5584,11 @@
           "ancora una precisazione."
         ]
       ],
-      "text": "Anno V · Lezione 2 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio. Lo scopo è rendere più precisa la\nscelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli\nallievi motivano prima la formula pertinente alla situazione proposta. Se le\ninformazioni non bastano per scegliere, indicano la domanda necessaria invece\ndi tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di\nacquisizione delle formule e approfondisce il modo in cui esse vengono\ncomprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
+      "text": "Anno V · Semestre 2 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio. Lo scopo è rendere più precisa la\nscelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli\nallievi motivano prima la formula pertinente alla situazione proposta. Se le\ninformazioni non bastano per scegliere, indicano la domanda necessaria invece\ndi tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di\nacquisizione delle formule e approfondisce il modo in cui esse vengono\ncomprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
       "folio": "39"
     },
     {
-      "title": "Anno V · Lezione 3 · Teoria",
+      "title": "Anno V · Semestre 3 · Teoria",
       "kind": "theory",
       "runs": [
         [
@@ -5596,7 +5596,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 3 · Teoria"
+          "Anno V · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -5732,11 +5732,11 @@
           "in parte."
         ]
       ],
-      "text": "Anno V · Lezione 3 · Teoria\nRivedere una descrizione\nIl docente presenterà testi nei quali un osservatore confonda un colore con un\nmateriale, una somiglianza con un'identità o un risultato plausibile con un\nritorno dimostrato. Gli allievi dovranno correggere il ragionamento, spiegando\nquali riferimenti manchino. Le esercitazioni pratiche useranno soltanto formule\ngià apprese, in prove distinte e guidate. Non si attribuiranno effetti nuovi a\ncombinazioni improvvisate. La relazione finale deve mostrare che lo studente\nsa conservare il soggetto del cambiamento lungo tutto il racconto e sa chiedere\nle informazioni necessarie per giudicarne l'esito.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
+      "text": "Anno V · Semestre 3 · Teoria\nRivedere una descrizione\nIl docente presenterà testi nei quali un osservatore confonda un colore con un\nmateriale, una somiglianza con un'identità o un risultato plausibile con un\nritorno dimostrato. Gli allievi dovranno correggere il ragionamento, spiegando\nquali riferimenti manchino. Le esercitazioni pratiche useranno soltanto formule\ngià apprese, in prove distinte e guidate. Non si attribuiranno effetti nuovi a\ncombinazioni improvvisate. La relazione finale deve mostrare che lo studente\nsa conservare il soggetto del cambiamento lungo tutto il racconto e sa chiedere\nle informazioni necessarie per giudicarne l'esito.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
       "folio": "40"
     },
     {
-      "title": "Anno V · Lezione 4 · Consolidamento",
+      "title": "Anno V · Semestre 4 · Consolidamento",
       "kind": "theory",
       "runs": [
         [
@@ -5744,7 +5744,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 4 · Consolidamento"
+          "Anno V · Semestre 4 · Consolidamento"
         ],
         [
           66,
@@ -5887,7 +5887,7 @@
           "ancora una precisazione."
         ]
       ],
-      "text": "Anno V · Lezione 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio. Lo scopo è rendere più precisa la\nscelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli\nallievi motivano prima la formula pertinente alla situazione proposta. Se le\ninformazioni non bastano per scegliere, indicano la domanda necessaria invece\ndi tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di\nacquisizione delle formule e approfondisce il modo in cui esse vengono\ncomprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
+      "text": "Anno V · Semestre 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio. Lo scopo è rendere più precisa la\nscelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli\nallievi motivano prima la formula pertinente alla situazione proposta. Se le\ninformazioni non bastano per scegliere, indicano la domanda necessaria invece\ndi tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di\nacquisizione delle formule e approfondisce il modo in cui esse vengono\ncomprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
       "folio": "41"
     },
     {
@@ -5909,7 +5909,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 1 · Teoria"
+          "Anno VI · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -6087,7 +6087,7 @@
           "quali osservazioni appartengono alla prova e quando il docente ne dispone la"
         ]
       ],
-      "text": "Anno VI · Lezione 1 · Teoria\nLo studio del congelamento\nGlacius è la nuova formula del sesto anno. La prima settimana ne affronta\nteoria e pratica; la seconda approfondisce il confronto fra effetti sul soggetto e\nindizi osservabili, riprendendo le conoscenze precedenti. Il congelamento delle\npersone non viene spiegato come un semplice rallentamento. La teoria deve\nmantenere la specificità dell'effetto e distinguere ciò che si vede da ciò che\nrichiede informazioni del docente. Non si assegnano temperature, tempi o\nprocedure di conclusione non definite.\nGlacius\nL’effetto studiato\nCongela le persone.\nIl congelamento del soggetto\nGlacius congela le persone. La definizione pone al centro una condizione del\nbersaglio e deve essere studiata senza ridurla a un generico rallentamento. Una\npersona che si muove meno non dimostra per questo solo fatto di essere\ncongelata; la relazione deve restare collegata alla dimostrazione e alle\ncondizioni note. Il sesto anno introduce un livello più esigente di lettura\ndell'effetto: l'allievo deve nominare precisamente ciò che viene insegnato e non\nsostituirlo con una conseguenza parziale o con un'impressione visiva.\nConseguenza e descrizione\nIl congelamento di una persona richiede una direzione particolarmente attenta\ndella pratica. Il libro non assegna temperature, tempi di permanenza, condizioni\nfisiologiche o procedure di rimozione non definite. La teoria può comunque\nsviluppare domande rigorose: chi è il bersaglio, quale effetto è annunciato,\nquali osservazioni appartengono alla prova e quando il docente ne dispone la",
+      "text": "Anno VI · Semestre 1 · Teoria\nLo studio del congelamento\nGlacius è la nuova formula del sesto anno. La prima settimana ne affronta\nteoria e pratica; la seconda approfondisce il confronto fra effetti sul soggetto e\nindizi osservabili, riprendendo le conoscenze precedenti. Il congelamento delle\npersone non viene spiegato come un semplice rallentamento. La teoria deve\nmantenere la specificità dell'effetto e distinguere ciò che si vede da ciò che\nrichiede informazioni del docente. Non si assegnano temperature, tempi o\nprocedure di conclusione non definite.\nGlacius\nL’effetto studiato\nCongela le persone.\nIl congelamento del soggetto\nGlacius congela le persone. La definizione pone al centro una condizione del\nbersaglio e deve essere studiata senza ridurla a un generico rallentamento. Una\npersona che si muove meno non dimostra per questo solo fatto di essere\ncongelata; la relazione deve restare collegata alla dimostrazione e alle\ncondizioni note. Il sesto anno introduce un livello più esigente di lettura\ndell'effetto: l'allievo deve nominare precisamente ciò che viene insegnato e non\nsostituirlo con una conseguenza parziale o con un'impressione visiva.\nConseguenza e descrizione\nIl congelamento di una persona richiede una direzione particolarmente attenta\ndella pratica. Il libro non assegna temperature, tempi di permanenza, condizioni\nfisiologiche o procedure di rimozione non definite. La teoria può comunque\nsviluppare domande rigorose: chi è il bersaglio, quale effetto è annunciato,\nquali osservazioni appartengono alla prova e quando il docente ne dispone la",
       "folio": "43"
     },
     {
@@ -6197,7 +6197,7 @@
       "folio": "44"
     },
     {
-      "title": "Anno VI · Lezione 2 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -6205,7 +6205,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 2 · Apprendimento"
+          "Anno VI · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -6383,11 +6383,11 @@
           "presente."
         ]
       ],
-      "text": "Anno VI · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Glacius. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Glacius\nEsponi il significato del congelamento delle persone e distinguilo da un\nsemplice rallentamento. Nella dimostrazione guidata separa le osservazioni\nesterne dalle informazioni del docente e dall’eventuale testimonianza del\nsoggetto.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno VI · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Glacius. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Glacius\nEsponi il significato del congelamento delle persone e distinguilo da un\nsemplice rallentamento. Nella dimostrazione guidata separa le osservazioni\nesterne dalle informazioni del docente e dall’eventuale testimonianza del\nsoggetto.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "45"
     },
     {
-      "title": "Anno VI · Lezione 3 · Teoria",
+      "title": "Anno VI · Semestre 3 · Teoria",
       "kind": "theory",
       "runs": [
         [
@@ -6395,7 +6395,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 3 · Teoria"
+          "Anno VI · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -6531,11 +6531,11 @@
           "in parte."
         ]
       ],
-      "text": "Anno VI · Lezione 3 · Teoria\nLa responsabilità della spiegazione\nLo studente deve saper esporre una dimostrazione prima di parteciparvi,\nindicando il risultato da riconoscere e le condizioni che il docente avrà\nstabilito. Il consolidamento successivo non insegna un nuovo potenziamento\nanticipato. Approfondisce la qualità del resoconto: osservazioni esterne,\nindicazioni ricevute ed esperienza del soggetto restano fonti distinte. La pratica\nsarà discussa rispetto all'obiettivo iniziale e la verifica richiederà una relazione\ncapace di dichiarare le incertezze. Questa maturità prepara il lavoro sulle\nformule del settimo anno.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
+      "text": "Anno VI · Semestre 3 · Teoria\nLa responsabilità della spiegazione\nLo studente deve saper esporre una dimostrazione prima di parteciparvi,\nindicando il risultato da riconoscere e le condizioni che il docente avrà\nstabilito. Il consolidamento successivo non insegna un nuovo potenziamento\nanticipato. Approfondisce la qualità del resoconto: osservazioni esterne,\nindicazioni ricevute ed esperienza del soggetto restano fonti distinte. La pratica\nsarà discussa rispetto all'obiettivo iniziale e la verifica richiederà una relazione\ncapace di dichiarare le incertezze. Questa maturità prepara il lavoro sulle\nformule del settimo anno.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
       "folio": "46"
     },
     {
-      "title": "Anno VI · Lezione 4 · Consolidamento",
+      "title": "Anno VI · Semestre 4 · Consolidamento",
       "kind": "theory",
       "runs": [
         [
@@ -6543,7 +6543,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 4 · Consolidamento"
+          "Anno VI · Semestre 4 · Consolidamento"
         ],
         [
           66,
@@ -6686,7 +6686,7 @@
           "ancora una precisazione."
         ]
       ],
-      "text": "Anno VI · Lezione 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio, Glacius. Lo scopo è rendere più\nprecisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del\nrisultato. Gli allievi motivano prima la formula pertinente alla situazione\nproposta. Se le informazioni non bastano per scegliere, indicano la domanda\nnecessaria invece di tentare un’esecuzione arbitraria. Il consolidamento\nconserva gli anni di acquisizione delle formule e approfondisce il modo in cui\nesse vengono comprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
+      "text": "Anno VI · Semestre 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: aguementi, Avis, Colovaria, Evanesco,\nAvifors, Reparifarge, Engorgio, Reducio, Glacius. Lo scopo è rendere più\nprecisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del\nrisultato. Gli allievi motivano prima la formula pertinente alla situazione\nproposta. Se le informazioni non bastano per scegliere, indicano la domanda\nnecessaria invece di tentare un’esecuzione arbitraria. Il consolidamento\nconserva gli anni di acquisizione delle formule e approfondisce il modo in cui\nesse vengono comprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
       "folio": "47"
     },
     {
@@ -6710,7 +6710,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 1 · Teoria"
+          "Anno VII · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -6888,7 +6888,7 @@
           "non deve cercare la prova più vistosa, ma una descrizione che permetta di"
         ]
       ],
-      "text": "Anno VII · Lezione 1 · Teoria\nPotenziamento, materia e copia\nIl settimo anno comprende Brumalis, Duro e Speculus vivum. La prima\nsettimana studia il rapporto con Glacius e la trasformazione del proprio corpo\nin metallo. La seconda affronta la creazione della propria copia. Le tre\ndescrizioni pongono problemi differenti e non vengono riunite sotto una\ngenerica idea di maggiore potere. Il potenziamento richiede un confronto, il\ncambiamento materiale una distinzione dalle qualità presunte, la copia\nun'analisi della somiglianza e del riferimento all'esecutore.\nBrumalis\nL’effetto studiato\nÈ un potenziamento di Glacius.\nIl rapporto con Glacius\nBrumalis è un potenziamento di Glacius. La conoscenza precedente è quindi il\npunto di partenza: il riferimento è il congelamento delle persone. La\ndescrizione di potenziamento non stabilisce però in che misura cambi ciascun\naspetto della dimostrazione. Non si devono inventare estensione, durata o\nconseguenze ulteriori per dare un'apparenza di completezza alla spiegazione. Il\nsettimo anno richiede di distinguere una relazione dichiarata fra formule dalla\nconoscenza dettagliata della variante, che deve essere precisata\nnell'insegnamento del docente.\nIl confronto delle condizioni\nPer confrontare una formula e un suo potenziamento occorre sapere quali\ncondizioni siano mantenute e quali cambino. Una differenza di bersaglio o di\nambiente può rendere più difficile interpretare ciò che viene visto. L'allievo\nnon deve cercare la prova più vistosa, ma una descrizione che permetta di",
+      "text": "Anno VII · Semestre 1 · Teoria\nPotenziamento, materia e copia\nIl settimo anno comprende Brumalis, Duro e Speculus vivum. La prima\nsettimana studia il rapporto con Glacius e la trasformazione del proprio corpo\nin metallo. La seconda affronta la creazione della propria copia. Le tre\ndescrizioni pongono problemi differenti e non vengono riunite sotto una\ngenerica idea di maggiore potere. Il potenziamento richiede un confronto, il\ncambiamento materiale una distinzione dalle qualità presunte, la copia\nun'analisi della somiglianza e del riferimento all'esecutore.\nBrumalis\nL’effetto studiato\nÈ un potenziamento di Glacius.\nIl rapporto con Glacius\nBrumalis è un potenziamento di Glacius. La conoscenza precedente è quindi il\npunto di partenza: il riferimento è il congelamento delle persone. La\ndescrizione di potenziamento non stabilisce però in che misura cambi ciascun\naspetto della dimostrazione. Non si devono inventare estensione, durata o\nconseguenze ulteriori per dare un'apparenza di completezza alla spiegazione. Il\nsettimo anno richiede di distinguere una relazione dichiarata fra formule dalla\nconoscenza dettagliata della variante, che deve essere precisata\nnell'insegnamento del docente.\nIl confronto delle condizioni\nPer confrontare una formula e un suo potenziamento occorre sapere quali\ncondizioni siano mantenute e quali cambino. Una differenza di bersaglio o di\nambiente può rendere più difficile interpretare ciò che viene visto. L'allievo\nnon deve cercare la prova più vistosa, ma una descrizione che permetta di",
       "folio": "49"
     },
     {
@@ -7209,7 +7209,7 @@
       "folio": "51"
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -7217,7 +7217,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 2 · Apprendimento"
+          "Anno VII · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -7402,11 +7402,11 @@
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ]
       ],
-      "text": "Anno VII · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Brumalis, Duro. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Brumalis\nRiprendi Glacius come riferimento e annota quali aspetti del potenziamento\nsiano stati precisati per la prova. Confronta soltanto condizioni dichiarate e non\ntrasformare un’impressione sull’effetto in una misura universale.\nLa prova di Duro\nMantieni il riferimento al proprio corpo come bersaglio della trasformazione in\nmetallo. Distingui ciò che il soggetto riferisce da ciò che i compagni osservano\ne non trattare il materiale come prova di invulnerabilità.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
+      "text": "Anno VII · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Brumalis, Duro. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Brumalis\nRiprendi Glacius come riferimento e annota quali aspetti del potenziamento\nsiano stati precisati per la prova. Confronta soltanto condizioni dichiarate e non\ntrasformare un’impressione sull’effetto in una misura universale.\nLa prova di Duro\nMantieni il riferimento al proprio corpo come bersaglio della trasformazione in\nmetallo. Distingui ciò che il soggetto riferisce da ciò che i compagni osservano\ne non trattare il materiale come prova di invulnerabilità.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
       "folio": "52"
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -7436,7 +7436,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 3 · Teoria"
+          "Anno VII · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -7614,7 +7614,7 @@
           "caratteristiche visibili senza trasformare l'esercizio in una ricerca di inganni fra"
         ]
       ],
-      "text": "Anno VII · Lezione 3 · Teoria\nLa conclusione della disciplina\nAl termine del percorso l'allievo deve saper riconoscere quanto una forma\nvisibile inviti a immaginare. Un materiale suggerisce resistenze, una copia\nsuggerisce comportamenti, un potenziamento suggerisce quantità. La teoria\ninsegna a separare queste aspettative dalle informazioni insegnate. Il docente\ncompleterà le condizioni delle prove e richiederà relazioni argomentate. Il\ntraguardo è un osservatore capace di comprendere una trasformazione senza\ncancellarne il punto di partenza e senza attribuirle un seguito che non sia stato\ndefinito.\nSpeculus vivum\nL’effetto studiato\nCrea una propria copia.\nLa comparsa di una propria copia\nSpeculus vivum crea una propria copia. Il risultato introduce il tema della\nsomiglianza senza spiegare automaticamente ogni qualità della copia. Aspetto,\nautonomia, durata e possibilità d'azione non possono essere ricavati tutti dal\nsolo termine. La teoria parte dalla relazione dichiarata fra l'esecutore e la figura\nprodotta. Chiamarla copia significa mantenere quel riferimento, non attribuirle\nun'identità indipendente o qualunque comportamento immaginabile. Lo\nstudente deve imparare a descrivere il risultato riconoscibile e a distinguere la\nsomiglianza osservata dalle proprietà che restano da precisare.\nConfrontare due presenze\nUn confronto rigoroso richiede di sapere chi sia l'esecutore e quale comparsa\nvenga osservata nella dimostrazione. Il docente può far descrivere posizioni e\ncaratteristiche visibili senza trasformare l'esercizio in una ricerca di inganni fra",
+      "text": "Anno VII · Semestre 3 · Teoria\nLa conclusione della disciplina\nAl termine del percorso l'allievo deve saper riconoscere quanto una forma\nvisibile inviti a immaginare. Un materiale suggerisce resistenze, una copia\nsuggerisce comportamenti, un potenziamento suggerisce quantità. La teoria\ninsegna a separare queste aspettative dalle informazioni insegnate. Il docente\ncompleterà le condizioni delle prove e richiederà relazioni argomentate. Il\ntraguardo è un osservatore capace di comprendere una trasformazione senza\ncancellarne il punto di partenza e senza attribuirle un seguito che non sia stato\ndefinito.\nSpeculus vivum\nL’effetto studiato\nCrea una propria copia.\nLa comparsa di una propria copia\nSpeculus vivum crea una propria copia. Il risultato introduce il tema della\nsomiglianza senza spiegare automaticamente ogni qualità della copia. Aspetto,\nautonomia, durata e possibilità d'azione non possono essere ricavati tutti dal\nsolo termine. La teoria parte dalla relazione dichiarata fra l'esecutore e la figura\nprodotta. Chiamarla copia significa mantenere quel riferimento, non attribuirle\nun'identità indipendente o qualunque comportamento immaginabile. Lo\nstudente deve imparare a descrivere il risultato riconoscibile e a distinguere la\nsomiglianza osservata dalle proprietà che restano da precisare.\nConfrontare due presenze\nUn confronto rigoroso richiede di sapere chi sia l'esecutore e quale comparsa\nvenga osservata nella dimostrazione. Il docente può far descrivere posizioni e\ncaratteristiche visibili senza trasformare l'esercizio in una ricerca di inganni fra",
       "folio": "54"
     },
     {
@@ -7738,7 +7738,7 @@
       "folio": "55"
     },
     {
-      "title": "Anno VII · Lezione 4 · Apprendimento",
+      "title": "Anno VII · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -7746,7 +7746,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 4 · Apprendimento"
+          "Anno VII · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -7917,7 +7917,7 @@
           "presente."
         ]
       ],
-      "text": "Anno VII · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Speculus vivum. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Speculus vivum\nDescrivi il rapporto fra l’esecutore e la propria copia nella dimostrazione.\nSepara la somiglianza visibile da facoltà o comportamenti non definiti e spiega\nquali conclusioni la prova permetta effettivamente di sostenere.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno VII · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Speculus vivum. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Speculus vivum\nDescrivi il rapporto fra l’esecutore e la propria copia nella dimostrazione.\nSepara la somiglianza visibile da facoltà o comportamenti non definiti e spiega\nquali conclusioni la prova permetta effettivamente di sostenere.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "56"
     },
     {
@@ -8069,7 +8069,7 @@
       "page": 8
     },
     {
-      "title": "Anno I · Lezione 1 · Teoria",
+      "title": "Anno I · Semestre 1 · Teoria",
       "page": 9
     },
     {
@@ -8081,11 +8081,11 @@
       "page": 10
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "page": 12
     },
     {
-      "title": "Anno I · Lezione 3 · Teoria",
+      "title": "Anno I · Semestre 3 · Teoria",
       "page": 14
     },
     {
@@ -8093,7 +8093,7 @@
       "page": 14
     },
     {
-      "title": "Anno I · Lezione 4 · Apprendimento",
+      "title": "Anno I · Semestre 4 · Apprendimento",
       "page": 16
     },
     {
@@ -8101,7 +8101,7 @@
       "page": 17
     },
     {
-      "title": "Anno II · Lezione 1 · Teoria",
+      "title": "Anno II · Semestre 1 · Teoria",
       "page": 18
     },
     {
@@ -8109,15 +8109,15 @@
       "page": 18
     },
     {
-      "title": "Anno II · Lezione 2 · Apprendimento",
+      "title": "Anno II · Semestre 2 · Apprendimento",
       "page": 20
     },
     {
-      "title": "Anno II · Lezione 3 · Teoria",
+      "title": "Anno II · Semestre 3 · Teoria",
       "page": 21
     },
     {
-      "title": "Anno II · Lezione 4 · Consolidamento",
+      "title": "Anno II · Semestre 4 · Consolidamento",
       "page": 22
     },
     {
@@ -8125,7 +8125,7 @@
       "page": 23
     },
     {
-      "title": "Anno III · Lezione 1 · Teoria",
+      "title": "Anno III · Semestre 1 · Teoria",
       "page": 24
     },
     {
@@ -8133,11 +8133,11 @@
       "page": 24
     },
     {
-      "title": "Anno III · Lezione 2 · Apprendimento",
+      "title": "Anno III · Semestre 2 · Apprendimento",
       "page": 26
     },
     {
-      "title": "Anno III · Lezione 3 · Teoria",
+      "title": "Anno III · Semestre 3 · Teoria",
       "page": 27
     },
     {
@@ -8145,7 +8145,7 @@
       "page": 27
     },
     {
-      "title": "Anno III · Lezione 4 · Apprendimento",
+      "title": "Anno III · Semestre 4 · Apprendimento",
       "page": 29
     },
     {
@@ -8153,7 +8153,7 @@
       "page": 30
     },
     {
-      "title": "Anno IV · Lezione 1 · Teoria",
+      "title": "Anno IV · Semestre 1 · Teoria",
       "page": 31
     },
     {
@@ -8161,11 +8161,11 @@
       "page": 31
     },
     {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
+      "title": "Anno IV · Semestre 2 · Apprendimento",
       "page": 33
     },
     {
-      "title": "Anno IV · Lezione 3 · Teoria",
+      "title": "Anno IV · Semestre 3 · Teoria",
       "page": 34
     },
     {
@@ -8173,7 +8173,7 @@
       "page": 34
     },
     {
-      "title": "Anno IV · Lezione 4 · Apprendimento",
+      "title": "Anno IV · Semestre 4 · Apprendimento",
       "page": 36
     },
     {
@@ -8181,19 +8181,19 @@
       "page": 37
     },
     {
-      "title": "Anno V · Lezione 1 · Teoria",
+      "title": "Anno V · Semestre 1 · Teoria",
       "page": 38
     },
     {
-      "title": "Anno V · Lezione 2 · Consolidamento",
+      "title": "Anno V · Semestre 2 · Consolidamento",
       "page": 39
     },
     {
-      "title": "Anno V · Lezione 3 · Teoria",
+      "title": "Anno V · Semestre 3 · Teoria",
       "page": 40
     },
     {
-      "title": "Anno V · Lezione 4 · Consolidamento",
+      "title": "Anno V · Semestre 4 · Consolidamento",
       "page": 41
     },
     {
@@ -8201,7 +8201,7 @@
       "page": 42
     },
     {
-      "title": "Anno VI · Lezione 1 · Teoria",
+      "title": "Anno VI · Semestre 1 · Teoria",
       "page": 43
     },
     {
@@ -8209,15 +8209,15 @@
       "page": 43
     },
     {
-      "title": "Anno VI · Lezione 2 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "page": 45
     },
     {
-      "title": "Anno VI · Lezione 3 · Teoria",
+      "title": "Anno VI · Semestre 3 · Teoria",
       "page": 46
     },
     {
-      "title": "Anno VI · Lezione 4 · Consolidamento",
+      "title": "Anno VI · Semestre 4 · Consolidamento",
       "page": 47
     },
     {
@@ -8225,7 +8225,7 @@
       "page": 48
     },
     {
-      "title": "Anno VII · Lezione 1 · Teoria",
+      "title": "Anno VII · Semestre 1 · Teoria",
       "page": 49
     },
     {
@@ -8237,11 +8237,11 @@
       "page": 50
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "page": 52
     },
     {
-      "title": "Anno VII · Lezione 3 · Teoria",
+      "title": "Anno VII · Semestre 3 · Teoria",
       "page": 54
     },
     {
@@ -8249,7 +8249,7 @@
       "page": 54
     },
     {
-      "title": "Anno VII · Lezione 4 · Apprendimento",
+      "title": "Anno VII · Semestre 4 · Apprendimento",
       "page": 56
     },
     {
