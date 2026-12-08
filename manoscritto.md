@@ -15,7 +15,7 @@ La Trasfigurazione richiede di osservare un cambiamento conservando memoria di c
 
 ### L'ordine dell'apprendimento
 
-Ogni annualità comprende due semestri, con una lezione teorica e una pratica per ciascuna. I capitoli sviluppano il ragionamento che precede la prova e restano strumenti di lettura dopo l'incontro. L'apprendimento pratico delle formule avviene sotto la direzione del docente e secondo le condizioni chiarite durante la lezione. Quando il programma non introduce un nuovo incantesimo, il lavoro approfondisce le conoscenze precedenti. La progressione non viene riempita con nomi aggiuntivi: si costruisce attraverso confronti più precisi, relazioni più affidabili e una migliore comprensione dei bersagli.
+Ogni annualità comprende due semestri, con una lezione teorica e una pratica per ciascuno. I capitoli sviluppano il ragionamento che precede la prova e restano strumenti di lettura dopo l'incontro. L'apprendimento pratico delle formule avviene sotto la direzione del docente e secondo le condizioni chiarite durante la lezione. Quando il programma non introduce un nuovo incantesimo, il lavoro approfondisce le conoscenze precedenti. La progressione non viene riempita con nomi aggiuntivi: si costruisce attraverso confronti più precisi, relazioni più affidabili e una migliore comprensione dei bersagli.
 
 
 ### Il limite come parte della conoscenza
