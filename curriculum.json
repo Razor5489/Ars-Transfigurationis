@@ -97,7 +97,8 @@
       "spells": [
         "aguementi",
         "Avis"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 1,
@@ -107,7 +108,8 @@
       "spells": [
         "aguementi",
         "Avis"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 1,
@@ -116,7 +118,8 @@
       "type": "teoria",
       "spells": [
         "Colovaria"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 1,
@@ -125,7 +128,8 @@
       "type": "pratica",
       "spells": [
         "Colovaria"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 2,
@@ -134,7 +138,8 @@
       "type": "teoria",
       "spells": [
         "Evanesco"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
@@ -143,21 +148,24 @@
       "type": "pratica",
       "spells": [
         "Evanesco"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 2,
       "week": 2,
       "number": 4,
       "type": "consolidamento",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 3,
@@ -166,7 +174,8 @@
       "type": "teoria",
       "spells": [
         "Avifors"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -175,7 +184,8 @@
       "type": "pratica",
       "spells": [
         "Avifors"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -184,7 +194,8 @@
       "type": "teoria",
       "spells": [
         "Reparifarge"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 3,
@@ -193,7 +204,8 @@
       "type": "pratica",
       "spells": [
         "Reparifarge"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -202,7 +214,8 @@
       "type": "teoria",
       "spells": [
         "Engorgio"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -211,7 +224,8 @@
       "type": "pratica",
       "spells": [
         "Engorgio"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -220,7 +234,8 @@
       "type": "teoria",
       "spells": [
         "Reducio"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -229,35 +244,40 @@
       "type": "pratica",
       "spells": [
         "Reducio"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 5,
       "week": 1,
       "number": 1,
       "type": "teoria",
-      "spells": []
+      "spells": [],
+      "semester": 1
     },
     {
       "year": 5,
       "week": 1,
       "number": 2,
       "type": "consolidamento",
-      "spells": []
+      "spells": [],
+      "semester": 1
     },
     {
       "year": 5,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 5,
       "week": 2,
       "number": 4,
       "type": "consolidamento",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 6,
@@ -266,7 +286,8 @@
       "type": "teoria",
       "spells": [
         "Glacius"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
@@ -275,21 +296,24 @@
       "type": "pratica",
       "spells": [
         "Glacius"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 6,
       "week": 2,
       "number": 4,
       "type": "consolidamento",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 7,
@@ -299,7 +323,8 @@
       "spells": [
         "Brumalis",
         "Duro"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
@@ -309,7 +334,8 @@
       "spells": [
         "Brumalis",
         "Duro"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
@@ -318,7 +344,8 @@
       "type": "teoria",
       "spells": [
         "Speculus vivum"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 7,
@@ -327,7 +354,8 @@
       "type": "pratica",
       "spells": [
         "Speculus vivum"
-      ]
+      ],
+      "semester": 2
     }
   ]
 }
